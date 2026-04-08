@@ -20,7 +20,7 @@ services:
     restart: unless-stopped
 
   wp_db:
-    image: mysql:8.4
+    image: mariadb:11
     restart: unless-stopped
     volumes:
       - wp_data:/var/lib/mysql
@@ -28,7 +28,7 @@ services:
       MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
       MYSQL_DATABASE: ${DB_NAME}
     healthcheck:
-      test: ["CMD-SHELL", "exit | mysql -h localhost -P 3306 -u root -p$$MYSQL_ROOT_PASSWORD"]
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
       interval: 10s
       timeout: 5s
       retries: 5
