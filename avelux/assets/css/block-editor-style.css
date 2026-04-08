@@ -1,0 +1,3279 @@
+/**
+ * Gutenberg editor styles
+ */
+.lte-font {
+  display: inline-block;
+  font-family: lte-font;
+  font-weight: 400 !important;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+[class^="lte-fontello-"]:before,
+[class*=" lte-fontello-"]:before {
+  font-family: "lte-font";
+  font-style: normal;
+  font-weight: normal;
+  speak: none;
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  text-align: center;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1em;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.text-sm {
+  font-size: 14px;
+  line-height: 1.9em;
+  display: inline-block;
+}
+.color-main {
+  color: #ccc2a2;
+  color: var(--main);
+}
+.color-second {
+  color: #ccc2a2;
+  color: var(--second);
+}
+.color-black {
+  color: #141617;
+  color: var(--black);
+}
+.color-gray {
+  color: #f3f3ee;
+  color: var(--gray);
+}
+.color-gray-light {
+  color: #eeeee5;
+  color: var(--gray-light);
+}
+.color-white {
+  color: #ffffff;
+  color: var(--white);
+}
+.color-white-text {
+  color: rgba(255, 255, 255, 0.8);
+}
+.color-green {
+  color: #2a3f33;
+  color: var(--green);
+}
+.color-red {
+  color: #b34325;
+  color: var(--red);
+}
+.color-yellow {
+  color: #f3c50c;
+  color: var(--yellow);
+}
+.clearfix:before,
+.clearfix:after {
+  content: " ";
+  display: table;
+}
+.clearfix:after {
+  clear: both;
+}
+.circle {
+  border-radius: 50%;
+  background-clip: border-box;
+}
+.lte-quote-char {
+  display: inline-block;
+  font-family: lte-font;
+  font-weight: 400 !important;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  content: "\E867";
+  display: block;
+  pointer-events: none;
+  z-index: 0;
+  font-size: 50px;
+  line-height: 1;
+  color: #ccc2a2;
+  color: var(--main);
+}
+@keyframes lte_shine {
+  100% {
+    left: 125%;
+  }
+}
+.lte-background-main {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  color: #ffffff;
+  color: var(--white);
+}
+.lte-background-second {
+  background-color: #ccc2a2;
+  background-color: var(--second);
+  color: #ffffff;
+  color: var(--white);
+}
+.lte-background-gray {
+  background-color: #f3f3ee;
+  background-color: var(--gray);
+  color: #141617;
+  color: var(--black);
+}
+.lte-background-gray-light {
+  background-color: #eeeee5;
+  background-color: var(--gray-light);
+  color: #141617;
+  color: var(--black);
+}
+.lte-background-white {
+  background-color: #ffffff;
+  background-color: var(--white);
+}
+.lte-background-black {
+  background-color: #141617;
+  background-color: var(--black);
+  color: #ffffff;
+  color: var(--white);
+}
+.lte-background-black p > a:not(.lte-btn) {
+  color: #ccc2a2;
+  color: var(--main);
+}
+.lte-background-black .lte-content-wrapper {
+  background-color: #141617;
+  background-color: var(--black);
+  color: #ffffff;
+  color: var(--white);
+}
+.lte-background-black-dark {
+  background: var(--black-dark);
+  color: #ffffff;
+  color: var(--white);
+}
+.lte-content-wrapper {
+  z-index: 3;
+  position: relative;
+  transition: all 0.2s ease;
+  min-height: calc(100vh - 72px);
+}
+body.admin-bar .lte-content-wrapper {
+  min-height: calc(100vh - 72px - 33px);
+}
+.error404.lte-bg-404 .lte-content-wrapper {
+  background-color: transparent !important;
+}
+@media (max-width: 992px) {
+  .lte-content-wrapper {
+    margin-bottom: 0 !important;
+  }
+}
+@media (max-width: 479px) {
+}
+body.lte-body-black .lte-content-wrapper {
+  background-color: var(--black-dark);
+  color: #ffffff;
+  color: var(--white);
+}
+body.lte-body-black .lte-footer-wrapper .lte-background-black {
+  background-color: var(--black-dark);
+}
+.page-template-full-width .lte-text-page > .row {
+  margin: 0 !important;
+}
+.page-template-full-width .lte-text-page > .row > div {
+  padding: 0;
+  width: 100%;
+}
+.screen-reader-text {
+  position: absolute !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  clip: rect(1px, 1px, 1px, 1px);
+}
+img {
+  height: auto;
+  max-width: 100%;
+  vertical-align: middle;
+}
+.full-width {
+  max-width: 100%;
+  height: auto;
+}
+a[href^=tel] {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.row:before {
+  display: none;
+}
+.row.row-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.row.row-center-x {
+  display: flex;
+  justify-content: center;
+}
+.center-flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.row.centered {
+  display: flex;
+  justify-content: center;
+}
+.container-short {
+  max-width: 1170px;
+}
+@media (max-width: 1599px) {
+  .container {
+    max-width: initial;
+  }
+}
+.col-xs-5ths {
+  width: 20%;
+  float: left;
+}
+@media (min-width: 768px) {
+  .col-sm-5ths {
+    width: 20%;
+    float: left;
+  }
+}
+@media (min-width: 992px) {
+  .col-md-5ths {
+    width: 20%;
+    float: left;
+  }
+}
+@media (min-width: 1200px) {
+  .col-lg-5ths {
+    width: 20%;
+    float: left;
+  }
+}
+@media (min-width: 1600px) {
+  .row.hideLastOdd .col-xl-4:last-child:not(:nth-child(odd)) {
+    display: none;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .row.hideLastOdd .col-lg-4:last-child:not(:nth-child(odd)) {
+    display: none;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .row.hideLastOdd .col-md-4:last-child:not(:nth-child(odd)) {
+    display: none;
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .row.hideLastOdd .col-sm-4:last-child:not(:nth-child(odd)) {
+    display: none;
+  }
+}
+@media (min-width: 480px) and (max-width: 767px) {
+  .row.hideLastOdd .col-ms-4:last-child:not(:nth-child(odd)) {
+    display: none;
+  }
+}
+@media (max-width: 479px) {
+  .row.hideLastOdd .col-xs-4:last-child:not(:nth-child(odd)) {
+    display: none;
+  }
+}
+@media (min-width: 1600px) {
+  .row.hideLastOdd .col-xl-6:nth-child(3) {
+    display: none;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .row.hideLastOdd .col-lg-6:nth-child(3) {
+    display: none;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .row.hideLastOdd .col-md-6:nth-child(3) {
+    display: none;
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .row.hideLastOdd .col-sm-6:nth-child(3) {
+    display: none;
+  }
+}
+@media (min-width: 480px) and (max-width: 767px) {
+  .row.hideLastOdd .col-ms-6:nth-child(3) {
+    display: none;
+  }
+}
+@media (max-width: 479px) {
+  .row.hideLastOdd .col-xs-6:nth-child(3) {
+    display: none;
+  }
+}
+button:focus {
+  outline: none;
+}
+.lte-slider-preview .elementor-section-wrap:first-child {
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.lte-slider-preview .elementor-section-wrap:first-child:before {
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  position: absolute;
+  pointer-events: none;
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.5;
+  background-color: #000000;
+  opacity: 0.2;
+  content: "";
+}
+.lte-slider-preview .elementor-section-wrap:first-child:before + .elementor-background-video-container + .elementor-container,
+.lte-slider-preview .elementor-section-wrap:first-child:before + .elementor-widget-wrap {
+  z-index: 2;
+}
+.lte-background-overlay {
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  position: absolute;
+  pointer-events: none;
+}
+.lte-background-overlay + .elementor-background-video-container + .elementor-container,
+.lte-background-overlay + .elementor-widget-wrap {
+  z-index: 2;
+}
+@media (min-width: 1200px) {
+  .lte-overlay-mobile-only-yes > .elementor-background-overlay,
+  .lte-overlay-mobile-only-yes > .lte-background-overlay {
+    display: none;
+  }
+}
+.lte-overlay-black-70 {
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.6;
+}
+.lte-overlay-black {
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.5;
+}
+.lte-overlay-semi-black {
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.2;
+}
+.lte-overlay-dark {
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.3;
+}
+.lte-overlay-semi-dark {
+  background: var(--black-dark);
+  opacity: 1;
+}
+.lte-overlay-light-black {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  opacity: 0.25;
+}
+.lte-overlay-main {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  opacity: 0.5;
+}
+.lte-overlay-light-main {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  opacity: 0.25;
+}
+.lte-overlay-white {
+  background-color: #ffffff;
+  background-color: var(--white);
+  opacity: 0.4;
+}
+.lte-overlay-gradient {
+  /*
+    background: radial-gradient(
+      circle,
+      @second 0%,
+      transparent 100%
+    );
+*/
+  background: radial-gradient(circle closest-corner at 50% 50%, var(--second) 0%, transparent 100%);
+  opacity: .65;
+}
+.lte-overlay-gradient-vertical {
+  background-image: -webkit-linear-gradient(270deg, #104473 10%, transparent 60%);
+  background-image: -moz-linear-gradient(270deg, #104473 10%, transparent 60%);
+  background-image: -ms-linear-gradient(270deg, #104473 10%, transparent 60%);
+  background-image: -o-linear-gradient(270deg, #104473 10%, transparent 60%);
+  background-image: linear-gradient(-180deg, #104473 10%, transparent 60%);
+}
+.lte-overlay-waves-top {
+  height: 7px;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-size: 30px 7px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 7'><path fill='%23fff' d='M30 7C22.485 6.98 22.455 3.67 15 3.67S7.5 6.91 0 7V0h30V7Z'/></svg>");
+}
+.lte-overlay-waves-bottom {
+  top: auto !important;
+  bottom: 0 !important;
+  height: 7px;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-size: 30px 7px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 7'><path fill='%23fff' d='M30 0C22.485 0.02 22.455 3.33 15 3.33S7.5 0.09 0 0V7h30V0Z'/></svg>");
+}
+.lte-overlay-gradient-vert {
+  background-image: -webkit-linear-gradient(270deg, transparent 60%, var(--black) 100%);
+  background-image: -moz-linear-gradient(270deg, transparent 60%, var(--black) 100%);
+  background-image: -ms-linear-gradient(270deg, transparent 60%, var(--black) 100%);
+  background-image: -o-linear-gradient(270deg, transparent 60%, var(--black) 100%);
+  background-image: linear-gradient(-180deg, transparent 60%, var(--black) 100%);
+}
+.lte-overlay-gradient-hor {
+  background-image: -webkit-linear-gradient(270deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+  background-image: -moz-linear-gradient(270deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+  background-image: -ms-linear-gradient(270deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+  background-image: -o-linear-gradient(270deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+  background-image: linear-gradient(-180deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+}
+.lte-overlay-vert-lines {
+  background: #0f0;
+}
+.lte-overlay-lines {
+  z-index: 1;
+}
+.lte-overlay-lines:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: url("assets/images/slider-bg-lines.png");
+  background-repeat: repeat-x;
+  background-position: center center;
+}
+.lte-overlay-gray-bg:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-position: center center;
+}
+.lte-overlay-wrapper-blur {
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.lte-overlay-blur:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-position: center center;
+}
+.lte-background-overlay-editor {
+  content: "";
+  position: absolute;
+}
+.elementor-editor-active .lte-background-overlay {
+  display: none;
+}
+.elementor-editor-active .lte-background-overlay-editor {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+}
+.elementor-editor-active .lte-overlay-wrapper-black-70 > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-black-70 > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.6;
+}
+.elementor-editor-active .lte-overlay-wrapper-black > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-black > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.5;
+}
+.elementor-editor-active .lte-overlay-wrapper-semi-black > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-semi-black > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.2;
+}
+.elementor-editor-active .lte-overlay-wrapper-semi-dark > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-semi-dark > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background: var(--black-dark);
+  opacity: 1;
+}
+.elementor-editor-active .lte-overlay-wrapper-dark > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-dark > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-color: #141617;
+  background-color: var(--black);
+  opacity: 0.3;
+}
+.elementor-editor-active .lte-overlay-wrapper-light-black > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-light-black > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  opacity: 0.25;
+}
+.elementor-editor-active .lte-overlay-wrapper-main > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-main > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  opacity: 0.5;
+}
+.elementor-editor-active .lte-overlay-wrapper-light-main > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-light-main > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  opacity: 0.25;
+}
+.elementor-editor-active .lte-overlay-wrapper-white > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-white > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-color: #ffffff;
+  background-color: var(--white);
+  opacity: 0.4;
+}
+.elementor-editor-active .lte-overlay-gradient-hor > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-gradient-hor > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-image: -webkit-linear-gradient(270deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+  background-image: -moz-linear-gradient(270deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+  background-image: -ms-linear-gradient(270deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+  background-image: -o-linear-gradient(270deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+  background-image: linear-gradient(-180deg, transparent 0%, rgba(29, 41, 57, 0.6) 70%);
+}
+.elementor-editor-active .lte-overlay-wrapper-lines > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-lines > .elementor-widget-wrap > .lte-background-overlay-editor {
+  z-index: 1;
+}
+.elementor-editor-active .lte-overlay-wrapper-lines > .lte-background-overlay-editor:after,
+.elementor-editor-active .lte-overlay-wrapper-lines > .elementor-widget-wrap > .lte-background-overlay-editor:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: url("assets/images/slider-bg-lines.png");
+  background-repeat: repeat-x;
+  background-position: center center;
+}
+.elementor-editor-active .lte-overlay-wrapper-gradient > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-gradient > .elementor-widget-wrap > .lte-background-overlay-editor {
+  /*
+    background: radial-gradient(
+      circle,
+      @second 0%,
+      transparent 100%
+    );
+*/
+  background: radial-gradient(circle closest-corner at 50% 50%, var(--second) 0%, transparent 100%);
+  opacity: .65;
+}
+.elementor-editor-active .lte-overlay-wrapper-gradient-vertical > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-gradient-vertical > .elementor-widget-wrap > .lte-background-overlay-editor {
+  background-image: -webkit-linear-gradient(270deg, #104473 10%, transparent 60%);
+  background-image: -moz-linear-gradient(270deg, #104473 10%, transparent 60%);
+  background-image: -ms-linear-gradient(270deg, #104473 10%, transparent 60%);
+  background-image: -o-linear-gradient(270deg, #104473 10%, transparent 60%);
+  background-image: linear-gradient(-180deg, #104473 10%, transparent 60%);
+}
+.elementor-editor-active .lte-overlay-wrapper-gray-bg > .lte-background-overlay-editor:after,
+.elementor-editor-active .lte-overlay-wrapper-gray-bg > .elementor-widget-wrap > .lte-background-overlay-editor:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-position: center center;
+}
+.elementor-editor-active .lte-overlay-wrapper-blur > .lte-background-overlay-editor:after,
+.elementor-editor-active .lte-overlay-wrapper-blur > .elementor-widget-wrap > .lte-background-overlay-editor:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-position: center center;
+}
+.elementor-editor-active .lte-overlay-wrapper-waves-top > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-waves-top > .elementor-widget-wrap > .lte-background-overlay-editor {
+  height: 7px;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-size: 30px 7px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 7'><path fill='%23fff' d='M30 7C22.485 6.98 22.455 3.67 15 3.67S7.5 6.91 0 7V0h30V7Z'/></svg>");
+}
+.elementor-editor-active .lte-overlay-wrapper-waves-bottom > .lte-background-overlay-editor,
+.elementor-editor-active .lte-overlay-wrapper-waves-bottom > .elementor-widget-wrap > .lte-background-overlay-editor {
+  top: auto !important;
+  bottom: 0 !important;
+  height: 7px;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-size: 30px 7px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 7'><path fill='%23fff' d='M30 0C22.485 0.02 22.455 3.33 15 3.33S7.5 0.09 0 0V7h30V0Z'/></svg>");
+}
+.wp-block {
+  max-width: 1020px;
+}
+.wp-block[data-align="wide"] {
+  max-width: 1200px;
+}
+.editor-styles-wrapper [data-block] {
+  margin-top: 0;
+}
+.edit-post-visual-editor .editor-block-list__block {
+  color: #141617;
+  color: var(--black);
+  margin: 0 auto;
+}
+.edit-post-visual-editor .editor-block-list__block p {
+  color: #141617;
+  color: var(--black);
+}
+@media (min-width: 1600px) {
+  .edit-post-visual-editor .editor-block-list__block {
+    max-width: 1020px;
+  }
+}
+@media (max-width: 1599px) {
+  .edit-post-visual-editor .editor-block-list__block {
+    max-width: 800px;
+  }
+}
+.edit-post-visual-editor .editor-block-list__block[data-align="wide"] {
+  max-width: 1200px;
+}
+@media (max-width: 1599px) {
+  .edit-post-visual-editor .editor-block-list__block[data-align="wide"] {
+    max-width: 1000px;
+  }
+}
+.edit-post-visual-editor .editor-block-list__block[data-align="full"] {
+  max-width: none;
+}
+.is-style-outline .wp-block-button__link {
+  background: transparent !important;
+  color: #ccc2a2 !important;
+  color: var(--main) !important;
+}
+.is-style-outline .wp-block-button__link:hover {
+  color: #141617 !important;
+  color: var(--black) !important;
+}
+.wp-block-button__link {
+  font-family: 'Google Sans', sans-serif;
+  font-family: var(--font-main), sans-serif;
+  letter-spacing: var(--font-main-letterspacing);
+  font-weight: 400;
+  font-size: 12px;
+  text-transform: uppercase;
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  color: #141617 !important;
+  color: var(--black) !important;
+}
+.wp-block-button__link br {
+  display: none !important;
+}
+.wp-block-button__link:hover {
+  color: #ffffff !important;
+  color: var(--white) !important;
+}
+.wp-block.editor-post-title__block {
+  max-width: 1400px;
+  margin-bottom: 14px;
+}
+.editor-styles-wrapper {
+  line-height: 1.6em;
+  font-size: 18px;
+}
+.editor-block-list__layout > .editor-block-list__block > .editor-block-list__block-edit {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.edit-post-visual-editor p,
+.edit-post-visual-editor,
+.blocks-rich-text__tinymce.mce-content-body {
+  font-size: inherit;
+  line-height: 1.6em;
+}
+.editor-styles-wrapper .wp-block .wp-block-image figcaption,
+.edit-post-visual-editor .editor-block-list__block .wp-block-image figcaption,
+.editor-post-title__block .editor-post-title__input,
+.edit-post-visual-editor .editor-block-list__block-edit,
+.edit-post-visual-editor {
+  font-family: 'Google Sans', sans-serif;
+  font-family: var(--font-main), sans-serif;
+  letter-spacing: var(--font-main-letterspacing);
+  font-weight: 400;
+}
+.editor-post-title__block .editor-post-title__input {
+  font-family: 'Google Sans', serif;
+  font-weight: 500;
+  font-family: var(--font-headers), serif;
+  letter-spacing: 0;
+  font-weight: 600;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-size: 48px;
+  line-height: 1.2em;
+  text-align: center;
+}
+@media (max-width: 1599px) {
+  .editor-post-title__block .editor-post-title__input {
+    font-size: 48px;
+  }
+}
+@media (max-width: 767px) {
+  .editor-post-title__block .editor-post-title__input {
+    font-size: 36px;
+  }
+}
+:where(.editor-styles-wrapper) h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+.editor-styles-wrapper .wp-block h1,
+.edit-post-visual-editor .editor-block-list__block h1,
+:where(.editor-styles-wrapper) h2,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2,
+.editor-styles-wrapper .wp-block h2,
+.edit-post-visual-editor .editor-block-list__block h2,
+:where(.editor-styles-wrapper) h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3,
+.editor-styles-wrapper .wp-block h3,
+.edit-post-visual-editor .editor-block-list__block h3,
+:where(.editor-styles-wrapper) h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4,
+.editor-styles-wrapper .wp-block h4,
+.edit-post-visual-editor .editor-block-list__block h4,
+:where(.editor-styles-wrapper) h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h5,
+.editor-styles-wrapper .wp-block h5,
+.edit-post-visual-editor .editor-block-list__block h5,
+:where(.editor-styles-wrapper) h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h6,
+.editor-styles-wrapper .wp-block h6,
+.edit-post-visual-editor .editor-block-list__block h6 {
+  /*		
+		&.mce-content-body {
+
+		.font-headers;
+		}
+
+		.font-headers;
+*/
+}
+:where(.editor-styles-wrapper) .has-main-theme-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-main-theme-color,
+.editor-styles-wrapper .wp-block .has-main-theme-color,
+.edit-post-visual-editor .editor-block-list__block .has-main-theme-color {
+  color: #ccc2a2;
+  color: var(--main);
+}
+:where(.editor-styles-wrapper) .has-gray-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-gray-color,
+.editor-styles-wrapper .wp-block .has-gray-color,
+.edit-post-visual-editor .editor-block-list__block .has-gray-color {
+  color: #f3f3ee;
+  color: var(--gray);
+}
+:where(.editor-styles-wrapper) .has-black-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-black-color,
+.editor-styles-wrapper .wp-block .has-black-color,
+.edit-post-visual-editor .editor-block-list__block .has-black-color {
+  color: #141617;
+  color: var(--black);
+}
+:where(.editor-styles-wrapper) .has-red-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-red-color,
+.editor-styles-wrapper .wp-block .has-red-color,
+.edit-post-visual-editor .editor-block-list__block .has-red-color {
+  color: #b34325;
+  color: var(--red);
+}
+:where(.editor-styles-wrapper) .has-main-theme-background-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-main-theme-background-color,
+.editor-styles-wrapper .wp-block .has-main-theme-background-color,
+.edit-post-visual-editor .editor-block-list__block .has-main-theme-background-color {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+}
+:where(.editor-styles-wrapper) .has-gray-background-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-gray-background-color,
+.editor-styles-wrapper .wp-block .has-gray-background-color,
+.edit-post-visual-editor .editor-block-list__block .has-gray-background-color {
+  background-color: #f3f3ee;
+  background-color: var(--gray);
+}
+:where(.editor-styles-wrapper) .has-black-background-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-black-background-color,
+.editor-styles-wrapper .wp-block .has-black-background-color,
+.edit-post-visual-editor .editor-block-list__block .has-black-background-color {
+  background-color: #141617;
+  background-color: var(--black);
+}
+:where(.editor-styles-wrapper) .has-red-background-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-red-background-color,
+.editor-styles-wrapper .wp-block .has-red-background-color,
+.edit-post-visual-editor .editor-block-list__block .has-red-background-color {
+  background-color: #b34325;
+  background-color: var(--red);
+}
+:where(.editor-styles-wrapper) p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block p,
+.editor-styles-wrapper .wp-block p,
+.edit-post-visual-editor .editor-block-list__block p {
+  margin-top: 0;
+}
+:where(.editor-styles-wrapper) .fa,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .fa,
+.editor-styles-wrapper .wp-block .fa,
+.edit-post-visual-editor .editor-block-list__block .fa {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+}
+:where(.editor-styles-wrapper) .fab,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .fab,
+.editor-styles-wrapper .wp-block .fab,
+.edit-post-visual-editor .editor-block-list__block .fab {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  font-family: 'Font Awesome 5 Brands';
+}
+:where(.editor-styles-wrapper) a,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block a,
+.editor-styles-wrapper .wp-block a,
+.edit-post-visual-editor .editor-block-list__block a {
+  /*
+	.color(@black-color, @black);
+
+	&:focus,
+	&:hover {
+
+		.color(@main-color, @main);
+		text-decoration: none;
+	}
+*/
+}
+.lte-background-black :where(.editor-styles-wrapper) h1,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+.lte-background-black .editor-styles-wrapper .wp-block h1,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block h1,
+.lte-background-black :where(.editor-styles-wrapper) h2,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2,
+.lte-background-black .editor-styles-wrapper .wp-block h2,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block h2,
+.lte-background-black :where(.editor-styles-wrapper) h3,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3,
+.lte-background-black .editor-styles-wrapper .wp-block h3,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block h3,
+.lte-background-black :where(.editor-styles-wrapper) h4,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4,
+.lte-background-black .editor-styles-wrapper .wp-block h4,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block h4,
+.lte-background-black :where(.editor-styles-wrapper) h5,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h5,
+.lte-background-black .editor-styles-wrapper .wp-block h5,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block h5,
+.lte-background-black :where(.editor-styles-wrapper) h6,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h6,
+.lte-background-black .editor-styles-wrapper .wp-block h6,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block h6 {
+  color: #ffffff;
+  color: var(--white);
+}
+:where(.editor-styles-wrapper) h1.align-left,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1.align-left,
+.editor-styles-wrapper .wp-block h1.align-left,
+.edit-post-visual-editor .editor-block-list__block h1.align-left,
+:where(.editor-styles-wrapper) h2.align-left,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2.align-left,
+.editor-styles-wrapper .wp-block h2.align-left,
+.edit-post-visual-editor .editor-block-list__block h2.align-left,
+:where(.editor-styles-wrapper) h3.align-left,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3.align-left,
+.editor-styles-wrapper .wp-block h3.align-left,
+.edit-post-visual-editor .editor-block-list__block h3.align-left,
+:where(.editor-styles-wrapper) h4.align-left,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4.align-left,
+.editor-styles-wrapper .wp-block h4.align-left,
+.edit-post-visual-editor .editor-block-list__block h4.align-left,
+:where(.editor-styles-wrapper) h5.align-left,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h5.align-left,
+.editor-styles-wrapper .wp-block h5.align-left,
+.edit-post-visual-editor .editor-block-list__block h5.align-left,
+:where(.editor-styles-wrapper) h6.align-left,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h6.align-left,
+.editor-styles-wrapper .wp-block h6.align-left,
+.edit-post-visual-editor .editor-block-list__block h6.align-left {
+  text-align: left !important;
+}
+:where(.editor-styles-wrapper) h1.align-center,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1.align-center,
+.editor-styles-wrapper .wp-block h1.align-center,
+.edit-post-visual-editor .editor-block-list__block h1.align-center,
+:where(.editor-styles-wrapper) h2.align-center,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2.align-center,
+.editor-styles-wrapper .wp-block h2.align-center,
+.edit-post-visual-editor .editor-block-list__block h2.align-center,
+:where(.editor-styles-wrapper) h3.align-center,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3.align-center,
+.editor-styles-wrapper .wp-block h3.align-center,
+.edit-post-visual-editor .editor-block-list__block h3.align-center,
+:where(.editor-styles-wrapper) h4.align-center,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4.align-center,
+.editor-styles-wrapper .wp-block h4.align-center,
+.edit-post-visual-editor .editor-block-list__block h4.align-center,
+:where(.editor-styles-wrapper) h5.align-center,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h5.align-center,
+.editor-styles-wrapper .wp-block h5.align-center,
+.edit-post-visual-editor .editor-block-list__block h5.align-center,
+:where(.editor-styles-wrapper) h6.align-center,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h6.align-center,
+.editor-styles-wrapper .wp-block h6.align-center,
+.edit-post-visual-editor .editor-block-list__block h6.align-center {
+  text-align: center !important;
+}
+:where(.editor-styles-wrapper) h1.align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1.align-right,
+.editor-styles-wrapper .wp-block h1.align-right,
+.edit-post-visual-editor .editor-block-list__block h1.align-right,
+:where(.editor-styles-wrapper) h2.align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2.align-right,
+.editor-styles-wrapper .wp-block h2.align-right,
+.edit-post-visual-editor .editor-block-list__block h2.align-right,
+:where(.editor-styles-wrapper) h3.align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3.align-right,
+.editor-styles-wrapper .wp-block h3.align-right,
+.edit-post-visual-editor .editor-block-list__block h3.align-right,
+:where(.editor-styles-wrapper) h4.align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4.align-right,
+.editor-styles-wrapper .wp-block h4.align-right,
+.edit-post-visual-editor .editor-block-list__block h4.align-right,
+:where(.editor-styles-wrapper) h5.align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h5.align-right,
+.editor-styles-wrapper .wp-block h5.align-right,
+.edit-post-visual-editor .editor-block-list__block h5.align-right,
+:where(.editor-styles-wrapper) h6.align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h6.align-right,
+.editor-styles-wrapper .wp-block h6.align-right,
+.edit-post-visual-editor .editor-block-list__block h6.align-right {
+  text-align: right !important;
+}
+:where(.editor-styles-wrapper) h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+.editor-styles-wrapper .wp-block h1,
+.edit-post-visual-editor .editor-block-list__block h1,
+:where(.editor-styles-wrapper) h2,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2,
+.editor-styles-wrapper .wp-block h2,
+.edit-post-visual-editor .editor-block-list__block h2,
+:where(.editor-styles-wrapper) h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3,
+.editor-styles-wrapper .wp-block h3,
+.edit-post-visual-editor .editor-block-list__block h3,
+:where(.editor-styles-wrapper) h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4,
+.editor-styles-wrapper .wp-block h4,
+.edit-post-visual-editor .editor-block-list__block h4,
+:where(.editor-styles-wrapper) h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h5,
+.editor-styles-wrapper .wp-block h5,
+.edit-post-visual-editor .editor-block-list__block h5,
+:where(.editor-styles-wrapper) h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h6,
+.editor-styles-wrapper .wp-block h6,
+.edit-post-visual-editor .editor-block-list__block h6 {
+  clear: both;
+  line-height: 1.3em;
+}
+:where(.editor-styles-wrapper) h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+.editor-styles-wrapper .wp-block h1,
+.edit-post-visual-editor .editor-block-list__block h1 {
+  margin: 0 0 10px;
+  font-size: 100px;
+}
+@media (min-width: 1200px) and (max-width: 1599px) {
+  :where(.editor-styles-wrapper) h1,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+  .editor-styles-wrapper .wp-block h1,
+  .edit-post-visual-editor .editor-block-list__block h1 {
+    font-size: 100px;
+  }
+}
+@media (max-width: 1200px) {
+  :where(.editor-styles-wrapper) h1,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+  .editor-styles-wrapper .wp-block h1,
+  .edit-post-visual-editor .editor-block-list__block h1 {
+    font-size: 80px;
+  }
+}
+@media (max-width: 992px) {
+  :where(.editor-styles-wrapper) h1,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+  .editor-styles-wrapper .wp-block h1,
+  .edit-post-visual-editor .editor-block-list__block h1 {
+    font-size: 64px;
+  }
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) h1,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+  .editor-styles-wrapper .wp-block h1,
+  .edit-post-visual-editor .editor-block-list__block h1 {
+    font-size: 48px;
+  }
+}
+@media (max-width: 479px) {
+  :where(.editor-styles-wrapper) h1,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+  .editor-styles-wrapper .wp-block h1,
+  .edit-post-visual-editor .editor-block-list__block h1 {
+    font-size: 48px;
+  }
+}
+:where(.editor-styles-wrapper) h2,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2,
+.editor-styles-wrapper .wp-block h2,
+.edit-post-visual-editor .editor-block-list__block h2 {
+  margin: 54px 0 16px;
+  font-size: 60px;
+  line-height: 1.2em;
+}
+@media (max-width: 1200px) {
+  :where(.editor-styles-wrapper) h2,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2,
+  .editor-styles-wrapper .wp-block h2,
+  .edit-post-visual-editor .editor-block-list__block h2 {
+    font-size: 64px;
+  }
+}
+@media (max-width: 992px) {
+  :where(.editor-styles-wrapper) h2,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2,
+  .editor-styles-wrapper .wp-block h2,
+  .edit-post-visual-editor .editor-block-list__block h2 {
+    font-size: 48px;
+  }
+}
+@media (max-width: 479px) {
+  :where(.editor-styles-wrapper) h2,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2,
+  .editor-styles-wrapper .wp-block h2,
+  .edit-post-visual-editor .editor-block-list__block h2 {
+    font-size: 36px;
+  }
+}
+:where(.editor-styles-wrapper) h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3,
+.editor-styles-wrapper .wp-block h3,
+.edit-post-visual-editor .editor-block-list__block h3 {
+  margin: 64px 0 16px;
+  font-size: 48px;
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) h3,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3,
+  .editor-styles-wrapper .wp-block h3,
+  .edit-post-visual-editor .editor-block-list__block h3 {
+    font-size: 40px;
+  }
+}
+:where(.editor-styles-wrapper) h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4,
+.editor-styles-wrapper .wp-block h4,
+.edit-post-visual-editor .editor-block-list__block h4 {
+  margin: 42px 0 16px;
+  font-size: 36px;
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) h4,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4,
+  .editor-styles-wrapper .wp-block h4,
+  .edit-post-visual-editor .editor-block-list__block h4 {
+    font-size: 30px;
+  }
+}
+:where(.editor-styles-wrapper) h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h5,
+.editor-styles-wrapper .wp-block h5,
+.edit-post-visual-editor .editor-block-list__block h5 {
+  margin: 42px 0 16px;
+  font-size: 30px;
+}
+:where(.editor-styles-wrapper) h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h6,
+.editor-styles-wrapper .wp-block h6,
+.edit-post-visual-editor .editor-block-list__block h6 {
+  margin: 42px 0 16px;
+  font-size: 24px;
+}
+:where(.editor-styles-wrapper) figure,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block figure,
+.editor-styles-wrapper .wp-block figure,
+.edit-post-visual-editor .editor-block-list__block figure {
+  margin: 1em 0px;
+}
+:where(.editor-styles-wrapper) pre,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block pre,
+.editor-styles-wrapper .wp-block pre,
+.edit-post-visual-editor .editor-block-list__block pre {
+  font-size: 16px;
+  line-height: 1.7em;
+  font-family: 'Google Sans', sans-serif;
+  font-family: var(--font-main), sans-serif;
+  letter-spacing: var(--font-main-letterspacing);
+  font-weight: 400;
+  border: 0;
+  border-radius: 0px;
+  padding: 45px;
+  background-color: #f3f3ee;
+  background-color: var(--gray);
+}
+:where(.editor-styles-wrapper) code,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block code,
+.editor-styles-wrapper .wp-block code,
+.edit-post-visual-editor .editor-block-list__block code {
+  color: #ffffff;
+  color: var(--white);
+  background-color: #f3f3ee;
+  background-color: var(--gray);
+}
+:where(.editor-styles-wrapper) small,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block small,
+.editor-styles-wrapper .wp-block small,
+.edit-post-visual-editor .editor-block-list__block small {
+  font-family: 'Google Sans', serif;
+  font-weight: 500;
+  font-family: var(--font-headers), serif;
+  letter-spacing: 0;
+  font-weight: 600;
+  font-size: 16px;
+}
+:where(.editor-styles-wrapper) ins,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ins,
+.editor-styles-wrapper .wp-block ins,
+.edit-post-visual-editor .editor-block-list__block ins {
+  text-decoration: none;
+}
+:where(.editor-styles-wrapper) hr,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr,
+.editor-styles-wrapper .wp-block hr,
+.edit-post-visual-editor .editor-block-list__block hr {
+  margin: 20px 0;
+  border-color: #141617;
+  border-color: var(--black);
+  opacity: 0.15;
+}
+:where(.editor-styles-wrapper) hr.wp-block-separator,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr.wp-block-separator,
+.editor-styles-wrapper .wp-block hr.wp-block-separator,
+.edit-post-visual-editor .editor-block-list__block hr.wp-block-separator {
+  margin: 20px auto !important;
+  border-color: #141617;
+  border-width: 2px;
+  border-color: #ffffff;
+  border-color: var(--white);
+}
+:where(.editor-styles-wrapper) hr.wp-block-separator.is-style-wide,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr.wp-block-separator.is-style-wide,
+.editor-styles-wrapper .wp-block hr.wp-block-separator.is-style-wide,
+.edit-post-visual-editor .editor-block-list__block hr.wp-block-separator.is-style-wide {
+  border-color: #141617;
+  border-color: #ffffff;
+  border-color: var(--white);
+}
+:where(.editor-styles-wrapper) hr.wp-block-separator.is-style-dots,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr.wp-block-separator.is-style-dots,
+.editor-styles-wrapper .wp-block hr.wp-block-separator.is-style-dots,
+.edit-post-visual-editor .editor-block-list__block hr.wp-block-separator.is-style-dots {
+  border-top: 2px dotted var(--black);
+  border-top-style: dotted;
+  border-color: #ffffff;
+  border-color: var(--white);
+}
+:where(.editor-styles-wrapper) hr.wp-block-separator.is-style-dots:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr.wp-block-separator.is-style-dots:before,
+.editor-styles-wrapper .wp-block hr.wp-block-separator.is-style-dots:before,
+.edit-post-visual-editor .editor-block-list__block hr.wp-block-separator.is-style-dots:before {
+  display: none;
+}
+:where(.editor-styles-wrapper) body:not(.lte-plugin-loaded) blockquote:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block body:not(.lte-plugin-loaded) blockquote:before,
+.editor-styles-wrapper .wp-block body:not(.lte-plugin-loaded) blockquote:before,
+.edit-post-visual-editor .editor-block-list__block body:not(.lte-plugin-loaded) blockquote:before,
+:where(.editor-styles-wrapper) body:not(.lte-plugin-loaded) .wp-block-quote:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block body:not(.lte-plugin-loaded) .wp-block-quote:before,
+.editor-styles-wrapper .wp-block body:not(.lte-plugin-loaded) .wp-block-quote:before,
+.edit-post-visual-editor .editor-block-list__block body:not(.lte-plugin-loaded) .wp-block-quote:before {
+  display: none !important;
+}
+:where(.editor-styles-wrapper) .wp-block-quote,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote,
+.editor-styles-wrapper .wp-block .wp-block-quote,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote,
+:where(.editor-styles-wrapper) blockquote,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote,
+.editor-styles-wrapper .wp-block blockquote,
+.edit-post-visual-editor .editor-block-list__block blockquote {
+  border: 0px solid var(--main);
+  background-color: #f3f3ee;
+  background-color: var(--gray);
+  border-radius: 0px;
+  padding: 80px 30px;
+  margin: 40px 0 40px 0px;
+  position: relative;
+  text-align: center;
+  font-family: 'Google Sans', sans-serif;
+  font-family: var(--font-main), sans-serif;
+  letter-spacing: var(--font-main-letterspacing);
+  font-weight: 400;
+  font-size: 24px;
+  font-weight: 300;
+}
+.lte-background-black :where(.editor-styles-wrapper) .wp-block-quote,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote,
+.lte-background-black .editor-styles-wrapper .wp-block .wp-block-quote,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block .wp-block-quote,
+.lte-background-black :where(.editor-styles-wrapper) blockquote,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote,
+.lte-background-black .editor-styles-wrapper .wp-block blockquote,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block blockquote {
+  color: #141617;
+  color: var(--black);
+  background-color: #ffffff;
+  background-color: var(--white);
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) .wp-block-quote,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote,
+  .editor-styles-wrapper .wp-block .wp-block-quote,
+  .edit-post-visual-editor .editor-block-list__block .wp-block-quote,
+  :where(.editor-styles-wrapper) blockquote,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote,
+  .editor-styles-wrapper .wp-block blockquote,
+  .edit-post-visual-editor .editor-block-list__block blockquote {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+:where(.editor-styles-wrapper) .wp-block-quote > *,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote > *,
+.editor-styles-wrapper .wp-block .wp-block-quote > *,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote > *,
+:where(.editor-styles-wrapper) blockquote > *,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote > *,
+.editor-styles-wrapper .wp-block blockquote > *,
+.edit-post-visual-editor .editor-block-list__block blockquote > * {
+  position: relative;
+  z-index: 1;
+}
+:where(.editor-styles-wrapper) .wp-block-quote p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote p,
+.editor-styles-wrapper .wp-block .wp-block-quote p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote p,
+:where(.editor-styles-wrapper) blockquote p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote p,
+.editor-styles-wrapper .wp-block blockquote p,
+.edit-post-visual-editor .editor-block-list__block blockquote p,
+:where(.editor-styles-wrapper) .wp-block-quote > p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote > p,
+.editor-styles-wrapper .wp-block .wp-block-quote > p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote > p,
+:where(.editor-styles-wrapper) blockquote > p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote > p,
+.editor-styles-wrapper .wp-block blockquote > p,
+.edit-post-visual-editor .editor-block-list__block blockquote > p {
+  color: #141617;
+  color: var(--black);
+  line-height: 1.7em;
+  margin-top: 0px;
+  font-style: italic;
+  font-size: 24px !important;
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) .wp-block-quote p,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote p,
+  .editor-styles-wrapper .wp-block .wp-block-quote p,
+  .edit-post-visual-editor .editor-block-list__block .wp-block-quote p,
+  :where(.editor-styles-wrapper) blockquote p,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote p,
+  .editor-styles-wrapper .wp-block blockquote p,
+  .edit-post-visual-editor .editor-block-list__block blockquote p,
+  :where(.editor-styles-wrapper) .wp-block-quote > p,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote > p,
+  .editor-styles-wrapper .wp-block .wp-block-quote > p,
+  .edit-post-visual-editor .editor-block-list__block .wp-block-quote > p,
+  :where(.editor-styles-wrapper) blockquote > p,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote > p,
+  .editor-styles-wrapper .wp-block blockquote > p,
+  .edit-post-visual-editor .editor-block-list__block blockquote > p {
+    font-size: 24px !important;
+  }
+}
+:where(.editor-styles-wrapper) .wp-block-quote a,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote a,
+.editor-styles-wrapper .wp-block .wp-block-quote a,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote a,
+:where(.editor-styles-wrapper) blockquote a,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote a,
+.editor-styles-wrapper .wp-block blockquote a,
+.edit-post-visual-editor .editor-block-list__block blockquote a {
+  color: #141617;
+  color: var(--black);
+  font-style: italic;
+}
+:where(.editor-styles-wrapper) .wp-block-quote a code:hover,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote a code:hover,
+.editor-styles-wrapper .wp-block .wp-block-quote a code:hover,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote a code:hover,
+:where(.editor-styles-wrapper) blockquote a code:hover,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote a code:hover,
+.editor-styles-wrapper .wp-block blockquote a code:hover,
+.edit-post-visual-editor .editor-block-list__block blockquote a code:hover {
+  color: #ccc2a2;
+  color: var(--main);
+}
+.lte-background-black :where(.editor-styles-wrapper) .wp-block-quote:after,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote:after,
+.lte-background-black .editor-styles-wrapper .wp-block .wp-block-quote:after,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block .wp-block-quote:after,
+.lte-background-black :where(.editor-styles-wrapper) blockquote:after,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote:after,
+.lte-background-black .editor-styles-wrapper .wp-block blockquote:after,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block blockquote:after {
+  opacity: 1;
+}
+:where(.editor-styles-wrapper) .wp-block-quote:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote:before,
+.editor-styles-wrapper .wp-block .wp-block-quote:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote:before,
+:where(.editor-styles-wrapper) blockquote:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote:before,
+.editor-styles-wrapper .wp-block blockquote:before,
+.edit-post-visual-editor .editor-block-list__block blockquote:before {
+  display: inline-block;
+  font-family: lte-font;
+  font-weight: 400 !important;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  content: "\E867";
+  display: block;
+  pointer-events: none;
+  z-index: 0;
+  font-size: 50px;
+  line-height: 1;
+  font-size: 48px;
+  color: #ccc2a2;
+  color: var(--main);
+  z-index: 1;
+  position: relative;
+  text-align: center;
+  margin: 10px auto 20px;
+  font-style: normal;
+}
+:where(.editor-styles-wrapper) .wp-block-quote cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote cite,
+.editor-styles-wrapper .wp-block .wp-block-quote cite,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote cite,
+:where(.editor-styles-wrapper) blockquote cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote cite,
+.editor-styles-wrapper .wp-block blockquote cite,
+.edit-post-visual-editor .editor-block-list__block blockquote cite {
+  font-style: normal;
+  text-align: center;
+  margin-bottom: 0px;
+  margin-top: 30px;
+  display: block;
+  font-family: 'Google Sans', serif;
+  font-weight: 500;
+  font-family: var(--font-headers), serif;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0;
+  opacity: 1;
+  position: relative;
+  background-size: 100% 1px;
+  background-position: 0% 100%;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.lte-simple,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.lte-simple,
+.editor-styles-wrapper .wp-block .wp-block-quote.lte-simple,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.lte-simple,
+:where(.editor-styles-wrapper) blockquote.lte-simple,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.lte-simple,
+.editor-styles-wrapper .wp-block blockquote.lte-simple,
+.edit-post-visual-editor .editor-block-list__block blockquote.lte-simple {
+  background: transparent;
+  border-left: 4px solid var(--main);
+  border-color: #ccc2a2;
+  border-color: var(--main);
+  text-align: start;
+  padding: 0 0 0 30px;
+  margin: 0;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.lte-simple > p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.lte-simple > p,
+.editor-styles-wrapper .wp-block .wp-block-quote.lte-simple > p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.lte-simple > p,
+:where(.editor-styles-wrapper) blockquote.lte-simple > p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.lte-simple > p,
+.editor-styles-wrapper .wp-block blockquote.lte-simple > p,
+.edit-post-visual-editor .editor-block-list__block blockquote.lte-simple > p,
+:where(.editor-styles-wrapper) .wp-block-quote.lte-simple p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.lte-simple p,
+.editor-styles-wrapper .wp-block .wp-block-quote.lte-simple p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.lte-simple p,
+:where(.editor-styles-wrapper) blockquote.lte-simple p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.lte-simple p,
+.editor-styles-wrapper .wp-block blockquote.lte-simple p,
+.edit-post-visual-editor .editor-block-list__block blockquote.lte-simple p {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 2em !important;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.lte-simple:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.lte-simple:before,
+.editor-styles-wrapper .wp-block .wp-block-quote.lte-simple:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.lte-simple:before,
+:where(.editor-styles-wrapper) blockquote.lte-simple:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.lte-simple:before,
+.editor-styles-wrapper .wp-block blockquote.lte-simple:before,
+.edit-post-visual-editor .editor-block-list__block blockquote.lte-simple:before {
+  display: none;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.lte-simple .lte-triangle,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.lte-simple .lte-triangle,
+.editor-styles-wrapper .wp-block .wp-block-quote.lte-simple .lte-triangle,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.lte-simple .lte-triangle,
+:where(.editor-styles-wrapper) blockquote.lte-simple .lte-triangle,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.lte-simple .lte-triangle,
+.editor-styles-wrapper .wp-block blockquote.lte-simple .lte-triangle,
+.edit-post-visual-editor .editor-block-list__block blockquote.lte-simple .lte-triangle {
+  display: none;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote:not(.is-large):not(.is-style-large),
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote:not(.is-large):not(.is-style-large),
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote:not(.is-large):not(.is-style-large),
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote:not(.is-large):not(.is-style-large),
+:where(.editor-styles-wrapper) blockquote.wp-block-quote:not(.is-large):not(.is-style-large),
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote:not(.is-large):not(.is-style-large),
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote:not(.is-large):not(.is-style-large),
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote:not(.is-large):not(.is-style-large) {
+  padding: 60px 80px 40px;
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote:not(.is-large):not(.is-style-large),
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote:not(.is-large):not(.is-style-large),
+  .editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote:not(.is-large):not(.is-style-large),
+  .edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote:not(.is-large):not(.is-style-large),
+  :where(.editor-styles-wrapper) blockquote.wp-block-quote:not(.is-large):not(.is-style-large),
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote:not(.is-large):not(.is-style-large),
+  .editor-styles-wrapper .wp-block blockquote.wp-block-quote:not(.is-large):not(.is-style-large),
+  .edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote:not(.is-large):not(.is-style-large) {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-style-large,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-style-large,
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-style-large,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-style-large,
+:where(.editor-styles-wrapper) blockquote.wp-block-quote.is-style-large,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-style-large,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-style-large,
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-style-large,
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-large,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-large,
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-large,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-large,
+:where(.editor-styles-wrapper) blockquote.wp-block-quote.is-large,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-large,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-large,
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-large {
+  padding: 60px 60px 60px;
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-style-large,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-style-large,
+  .editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-style-large,
+  .edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-style-large,
+  :where(.editor-styles-wrapper) blockquote.wp-block-quote.is-style-large,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-style-large,
+  .editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-style-large,
+  .edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-style-large,
+  :where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-large,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-large,
+  .editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-large,
+  .edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-large,
+  :where(.editor-styles-wrapper) blockquote.wp-block-quote.is-large,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-large,
+  .editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-large,
+  .edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-large {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-style-large p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-style-large p,
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-style-large p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-style-large p,
+:where(.editor-styles-wrapper) blockquote.wp-block-quote.is-style-large p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-style-large p,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-style-large p,
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-style-large p,
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-large p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-large p,
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-large p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-large p,
+:where(.editor-styles-wrapper) blockquote.wp-block-quote.is-large p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-large p,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-large p,
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-large p {
+  font-size: 24px !important;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-style-large cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-style-large cite,
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-style-large cite,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-style-large cite,
+:where(.editor-styles-wrapper) blockquote.wp-block-quote.is-style-large cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-style-large cite,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-style-large cite,
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-style-large cite,
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-large cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-large cite,
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-large cite,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-large cite,
+:where(.editor-styles-wrapper) blockquote.wp-block-quote.is-large cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-large cite,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-large cite,
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-large cite,
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-style-large p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-style-large p,
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-style-large p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-style-large p,
+:where(.editor-styles-wrapper) blockquote.wp-block-quote.is-style-large p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-style-large p,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-style-large p,
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-style-large p,
+:where(.editor-styles-wrapper) .wp-block-quote.wp-block-quote.is-large p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.wp-block-quote.is-large p,
+.editor-styles-wrapper .wp-block .wp-block-quote.wp-block-quote.is-large p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.wp-block-quote.is-large p,
+:where(.editor-styles-wrapper) blockquote.wp-block-quote.is-large p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.wp-block-quote.is-large p,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-large p,
+.edit-post-visual-editor .editor-block-list__block blockquote.wp-block-quote.is-large p {
+  text-align: center;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.has-text-align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.has-text-align-right,
+.editor-styles-wrapper .wp-block .wp-block-quote.has-text-align-right,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.has-text-align-right,
+:where(.editor-styles-wrapper) blockquote.has-text-align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.has-text-align-right,
+.editor-styles-wrapper .wp-block blockquote.has-text-align-right,
+.edit-post-visual-editor .editor-block-list__block blockquote.has-text-align-right {
+  text-align: right;
+  border-top: 0;
+  border-bottom: 0;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.has-text-align-right cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.has-text-align-right cite,
+.editor-styles-wrapper .wp-block .wp-block-quote.has-text-align-right cite,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.has-text-align-right cite,
+:where(.editor-styles-wrapper) blockquote.has-text-align-right cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.has-text-align-right cite,
+.editor-styles-wrapper .wp-block blockquote.has-text-align-right cite,
+.edit-post-visual-editor .editor-block-list__block blockquote.has-text-align-right cite {
+  margin: 0;
+  text-align: right;
+  display: inline-block;
+}
+.lte-background-black :where(.editor-styles-wrapper) .wp-block-quote .lte-triangle:after,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote .lte-triangle:after,
+.lte-background-black .editor-styles-wrapper .wp-block .wp-block-quote .lte-triangle:after,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block .wp-block-quote .lte-triangle:after,
+.lte-background-black :where(.editor-styles-wrapper) blockquote .lte-triangle:after,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote .lte-triangle:after,
+.lte-background-black .editor-styles-wrapper .wp-block blockquote .lte-triangle:after,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block blockquote .lte-triangle:after {
+  border-color: var(--black) transparent transparent transparent;
+}
+:where(.editor-styles-wrapper) .wp-block-quote.has-text-align-right,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote.has-text-align-right,
+.editor-styles-wrapper .wp-block .wp-block-quote.has-text-align-right,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote.has-text-align-right {
+  border-color: #ccc2a2;
+  border-color: var(--main);
+}
+:where(.editor-styles-wrapper) blockquote.is-style-large:after,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.is-style-large:after,
+.editor-styles-wrapper .wp-block blockquote.is-style-large:after,
+.edit-post-visual-editor .editor-block-list__block blockquote.is-style-large:after,
+:where(.editor-styles-wrapper) blockquote.extraclass:after,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.extraclass:after,
+.editor-styles-wrapper .wp-block blockquote.extraclass:after,
+.edit-post-visual-editor .editor-block-list__block blockquote.extraclass:after,
+:where(.editor-styles-wrapper) figure > blockquote:after,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block figure > blockquote:after,
+.editor-styles-wrapper .wp-block figure > blockquote:after,
+.edit-post-visual-editor .editor-block-list__block figure > blockquote:after,
+:where(.editor-styles-wrapper) blockquote.is-style-large .lte-triangle,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.is-style-large .lte-triangle,
+.editor-styles-wrapper .wp-block blockquote.is-style-large .lte-triangle,
+.edit-post-visual-editor .editor-block-list__block blockquote.is-style-large .lte-triangle,
+:where(.editor-styles-wrapper) blockquote.extraclass .lte-triangle,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block blockquote.extraclass .lte-triangle,
+.editor-styles-wrapper .wp-block blockquote.extraclass .lte-triangle,
+.edit-post-visual-editor .editor-block-list__block blockquote.extraclass .lte-triangle,
+:where(.editor-styles-wrapper) figure > blockquote .lte-triangle,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block figure > blockquote .lte-triangle,
+.editor-styles-wrapper .wp-block figure > blockquote .lte-triangle,
+.edit-post-visual-editor .editor-block-list__block figure > blockquote .lte-triangle {
+  display: none;
+}
+:where(.editor-styles-wrapper) .wp-block-quote cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote cite,
+.editor-styles-wrapper .wp-block .wp-block-quote cite,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote cite {
+  max-width: 200px;
+  margin: 0 auto;
+}
+:where(.editor-styles-wrapper) .wp-block-quote .lte-triangle,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote .lte-triangle,
+.editor-styles-wrapper .wp-block .wp-block-quote .lte-triangle,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote .lte-triangle {
+  bottom: -10px;
+}
+:where(.editor-styles-wrapper) .wp-block-image figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-image figcaption,
+.editor-styles-wrapper .wp-block .wp-block-image figcaption,
+.edit-post-visual-editor .editor-block-list__block .wp-block-image figcaption {
+  margin-top: -10px;
+}
+:where(.editor-styles-wrapper) .wp-block-gallery,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-gallery,
+.editor-styles-wrapper .wp-block .wp-block-gallery,
+.edit-post-visual-editor .editor-block-list__block .wp-block-gallery {
+  display: flex;
+  margin-bottom: 20px;
+}
+:where(.editor-styles-wrapper) .wp-block-gallery img,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-gallery img,
+.editor-styles-wrapper .wp-block .wp-block-gallery img,
+.edit-post-visual-editor .editor-block-list__block .wp-block-gallery img {
+  border-radius: 0px;
+}
+:where(.editor-styles-wrapper) .wp-block-image img,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-image img,
+.editor-styles-wrapper .wp-block .wp-block-image img,
+.edit-post-visual-editor .editor-block-list__block .wp-block-image img {
+  border-radius: 0px;
+  margin-bottom: 20px;
+}
+:where(.editor-styles-wrapper) .wp-block-pullquote.alignleft p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote.alignleft p,
+.editor-styles-wrapper .wp-block .wp-block-pullquote.alignleft p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote.alignleft p,
+:where(.editor-styles-wrapper) .wp-block-pullquote.alignright p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote.alignright p,
+.editor-styles-wrapper .wp-block .wp-block-pullquote.alignright p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote.alignright p {
+  font-size: 16px;
+}
+:where(.editor-styles-wrapper) .wp-block-pullquote,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote,
+.editor-styles-wrapper .wp-block .wp-block-pullquote,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote {
+  border: 0 none;
+  color: #ccc2a2;
+  color: var(--main);
+  padding: 0;
+}
+:where(.editor-styles-wrapper) .wp-block-pullquote p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote p,
+.editor-styles-wrapper .wp-block .wp-block-pullquote p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote p {
+  font-size: 18px;
+}
+:where(.editor-styles-wrapper) .wp-block-pullquote cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote cite,
+.editor-styles-wrapper .wp-block .wp-block-pullquote cite,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote cite {
+  text-align: center;
+  text-transform: none;
+}
+:where(.editor-styles-wrapper) ul.aligncenter,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ul.aligncenter,
+.editor-styles-wrapper .wp-block ul.aligncenter,
+.edit-post-visual-editor .editor-block-list__block ul.aligncenter {
+  list-style: none;
+}
+:where(.editor-styles-wrapper) ul.wp-block-gallery,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ul.wp-block-gallery,
+.editor-styles-wrapper .wp-block ul.wp-block-gallery,
+.edit-post-visual-editor .editor-block-list__block ul.wp-block-gallery {
+  margin-left: 0;
+}
+:where(.editor-styles-wrapper) .wp-block-button__link,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button__link,
+.editor-styles-wrapper .wp-block .wp-block-button__link,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button__link {
+  transition: all 0.3s;
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  display: inline-block !important;
+}
+:where(.editor-styles-wrapper) .wp-block-button__link:hover,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button__link:hover,
+.editor-styles-wrapper .wp-block .wp-block-button__link:hover,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button__link:hover {
+  background-color: #141617;
+  background-color: var(--black);
+}
+:where(.editor-styles-wrapper) .wp-block-button,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button,
+.editor-styles-wrapper .wp-block .wp-block-button,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button {
+  margin: 0 0 30px;
+  display: block;
+}
+:where(.editor-styles-wrapper) .wp-block-button.alignleft,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button.alignleft,
+.editor-styles-wrapper .wp-block .wp-block-button.alignleft,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button.alignleft {
+  margin-right: 20px;
+}
+:where(.editor-styles-wrapper) .wp-block-button.is-style-squared .wp-block-button__link,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button.is-style-squared .wp-block-button__link,
+.editor-styles-wrapper .wp-block .wp-block-button.is-style-squared .wp-block-button__link,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button.is-style-squared .wp-block-button__link {
+  border-radius: 0;
+}
+:where(.editor-styles-wrapper) .wp-block-button.is-style-outline .wp-block-button__link,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button.is-style-outline .wp-block-button__link,
+.editor-styles-wrapper .wp-block .wp-block-button.is-style-outline .wp-block-button__link,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button.is-style-outline .wp-block-button__link {
+  border: 1px solid var(--main);
+  border-color: #ccc2a2;
+  border-color: var(--main);
+  color: #ccc2a2;
+  color: var(--main);
+}
+:where(.editor-styles-wrapper) .wp-block-button.is-style-outline .wp-block-button__link:hover,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button.is-style-outline .wp-block-button__link:hover,
+.editor-styles-wrapper .wp-block .wp-block-button.is-style-outline .wp-block-button__link:hover,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button.is-style-outline .wp-block-button__link:hover {
+  background-color: transparent;
+  border-color: #141617;
+  border-color: var(--black);
+  color: #141617;
+  color: var(--black);
+}
+.lte-background-black :where(.editor-styles-wrapper) .wp-block-button.is-style-outline .wp-block-button__link:hover,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button.is-style-outline .wp-block-button__link:hover,
+.lte-background-black .editor-styles-wrapper .wp-block .wp-block-button.is-style-outline .wp-block-button__link:hover,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block .wp-block-button.is-style-outline .wp-block-button__link:hover {
+  border-color: #ffffff;
+  border-color: var(--white);
+  color: #ffffff;
+  color: var(--white);
+}
+:where(.editor-styles-wrapper) .has-left-content,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .has-left-content,
+.editor-styles-wrapper .wp-block .has-left-content,
+.edit-post-visual-editor .editor-block-list__block .has-left-content {
+  justify-content: left !important;
+}
+:where(.editor-styles-wrapper) .wp-block-cover,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover,
+.editor-styles-wrapper .wp-block .wp-block-cover,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover,
+:where(.editor-styles-wrapper) .wp-block-cover-image,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover-image,
+.editor-styles-wrapper .wp-block .wp-block-cover-image,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover-image {
+  margin-bottom: 20px;
+}
+:where(.editor-styles-wrapper) .wp-block-cover.has-left-content,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover.has-left-content,
+.editor-styles-wrapper .wp-block .wp-block-cover.has-left-content,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover.has-left-content,
+:where(.editor-styles-wrapper) .wp-block-cover-image.has-left-content,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover-image.has-left-content,
+.editor-styles-wrapper .wp-block .wp-block-cover-image.has-left-content,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover-image.has-left-content {
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+}
+:where(.editor-styles-wrapper) .wp-block-cover,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover,
+.editor-styles-wrapper .wp-block .wp-block-cover,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover {
+  border-radius: 0px;
+}
+:where(.editor-styles-wrapper) .wp-block-cover.alignleft .wp-block-cover__inner-container,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover.alignleft .wp-block-cover__inner-container,
+.editor-styles-wrapper .wp-block .wp-block-cover.alignleft .wp-block-cover__inner-container,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover.alignleft .wp-block-cover__inner-container {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+:where(.editor-styles-wrapper) .wp-block-cover-image .wp-block-cover-image-text,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover-image .wp-block-cover-image-text,
+.editor-styles-wrapper .wp-block .wp-block-cover-image .wp-block-cover-image-text,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover-image .wp-block-cover-image-text,
+:where(.editor-styles-wrapper) .wp-block-cover .wp-block-cover-text,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover .wp-block-cover-text,
+.editor-styles-wrapper .wp-block .wp-block-cover .wp-block-cover-text,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover .wp-block-cover-text {
+  /*
+	padding-left: 0px !important;
+	padding-right: 0px !important;
+*/
+  line-height: 1.7em;
+  max-width: initial;
+}
+:where(.editor-styles-wrapper) .wp-block-cover .wp-block-cover-text,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover .wp-block-cover-text,
+.editor-styles-wrapper .wp-block .wp-block-cover .wp-block-cover-text,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover .wp-block-cover-text {
+  font-size: 24px;
+}
+:where(.editor-styles-wrapper) .wp-block-cover p:not(.has-text-color),
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover p:not(.has-text-color),
+.editor-styles-wrapper .wp-block .wp-block-cover p:not(.has-text-color),
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover p:not(.has-text-color) {
+  color: #ffffff;
+  color: var(--white);
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper {
+  position: relative;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper iframe,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper iframe,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper iframe,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper iframe,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper iframe,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper iframe,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper iframe,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper iframe,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper iframe,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper iframe,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper iframe,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper iframe,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper iframe,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper iframe,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper iframe {
+  bottom: 0;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 100%;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper:before,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper:before,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper:before,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-9-16 .wp-block-embed__wrapper:before,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper:before,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper:before,
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper:before {
+  content: "";
+  display: block;
+  padding-top: 50%;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-21-9 .wp-block-embed__wrapper:before {
+  padding-top: 42.85%;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-18-9 .wp-block-embed__wrapper:before {
+  padding-top: 50%;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-16-9 .wp-block-embed__wrapper:before {
+  padding-top: 56.25%;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-4-3 .wp-block-embed__wrapper:before {
+  padding-top: 75%;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-1-1 .wp-block-embed__wrapper:before {
+  padding-top: 100%;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-9-6 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-9-6 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-9-6 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-9-6 .wp-block-embed__wrapper:before {
+  padding-top: 66.66%;
+}
+:where(.editor-styles-wrapper) .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper:before,
+.editor-styles-wrapper .wp-block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper:before,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed.wp-embed-aspect-1-2 .wp-block-embed__wrapper:before {
+  padding-top: 200%;
+}
+:where(.editor-styles-wrapper) .wp-block-button__link,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button__link,
+.editor-styles-wrapper .wp-block .wp-block-button__link,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button__link {
+  font-family: 'Google Sans', sans-serif;
+  font-family: var(--font-main), sans-serif;
+  letter-spacing: var(--font-main-letterspacing);
+  font-weight: 400;
+  color: #ffffff;
+  color: var(--white);
+  font-size: 14px;
+}
+:where(.editor-styles-wrapper) .wp-block-button__link:hover,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-button__link:hover,
+.editor-styles-wrapper .wp-block .wp-block-button__link:hover,
+.edit-post-visual-editor .editor-block-list__block .wp-block-button__link:hover {
+  background-color: #141617;
+  background-color: var(--black);
+  color: #ffffff;
+  color: var(--white);
+}
+:where(.editor-styles-wrapper) .wp-block-pullquote cite,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote cite,
+.editor-styles-wrapper .wp-block .wp-block-pullquote cite,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote cite {
+  font-size: 18px;
+  color: #ccc2a2;
+  color: var(--main);
+}
+:where(.editor-styles-wrapper) .wp-block-pullquote blockquote,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote blockquote,
+.editor-styles-wrapper .wp-block .wp-block-pullquote blockquote,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote blockquote {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+:where(.editor-styles-wrapper) .wp-block-pullquote.is-style-solid-color,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote.is-style-solid-color,
+.editor-styles-wrapper .wp-block .wp-block-pullquote.is-style-solid-color,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote.is-style-solid-color {
+  border-radius: 0px;
+}
+:where(.editor-styles-wrapper) .wp-block-pullquote.is-style-solid-color blockquote,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote.is-style-solid-color blockquote,
+.editor-styles-wrapper .wp-block .wp-block-pullquote.is-style-solid-color blockquote,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote.is-style-solid-color blockquote {
+  background-color: transparent;
+  border: 0 none !important;
+  text-align: center !important;
+}
+:where(.editor-styles-wrapper) .blog-post p.has-small-font-size,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .blog-post p.has-small-font-size,
+.editor-styles-wrapper .wp-block .blog-post p.has-small-font-size,
+.edit-post-visual-editor .editor-block-list__block .blog-post p.has-small-font-size,
+:where(.editor-styles-wrapper) p.has-small-font-size,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block p.has-small-font-size,
+.editor-styles-wrapper .wp-block p.has-small-font-size,
+.edit-post-visual-editor .editor-block-list__block p.has-small-font-size {
+  font-size: 14px;
+}
+:where(.editor-styles-wrapper) .blog-post p.has-large-font-size,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .blog-post p.has-large-font-size,
+.editor-styles-wrapper .wp-block .blog-post p.has-large-font-size,
+.edit-post-visual-editor .editor-block-list__block .blog-post p.has-large-font-size,
+:where(.editor-styles-wrapper) p.has-large-font-size,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block p.has-large-font-size,
+.editor-styles-wrapper .wp-block p.has-large-font-size,
+.edit-post-visual-editor .editor-block-list__block p.has-large-font-size {
+  font-size: 24px;
+}
+:where(.editor-styles-wrapper) .alignfull > figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .alignfull > figcaption,
+.editor-styles-wrapper .wp-block .alignfull > figcaption,
+.edit-post-visual-editor .editor-block-list__block .alignfull > figcaption,
+:where(.editor-styles-wrapper) .alignfull > .wp-caption-text,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .alignfull > .wp-caption-text,
+.editor-styles-wrapper .wp-block .alignfull > .wp-caption-text,
+.edit-post-visual-editor .editor-block-list__block .alignfull > .wp-caption-text {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 58rem;
+}
+:where(.editor-styles-wrapper) figure.wp-block-gallery.alignfull,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block figure.wp-block-gallery.alignfull,
+.editor-styles-wrapper .wp-block figure.wp-block-gallery.alignfull,
+.edit-post-visual-editor .editor-block-list__block figure.wp-block-gallery.alignfull {
+  margin-bottom: 6rem !important;
+  margin-top: 6rem !important;
+}
+:where(.editor-styles-wrapper) .wp-block-table.is-style-stripes tbody tr:nth-child(2n+1),
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-table.is-style-stripes tbody tr:nth-child(2n+1),
+.editor-styles-wrapper .wp-block .wp-block-table.is-style-stripes tbody tr:nth-child(2n+1),
+.edit-post-visual-editor .editor-block-list__block .wp-block-table.is-style-stripes tbody tr:nth-child(2n+1) {
+  background-color: #f3f3ee;
+  background-color: var(--gray);
+}
+:where(.editor-styles-wrapper) .wp-block-code,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-code,
+.editor-styles-wrapper .wp-block .wp-block-code,
+.edit-post-visual-editor .editor-block-list__block .wp-block-code {
+  border: 0 none;
+  color: #141617;
+  color: var(--black);
+}
+:where(.editor-styles-wrapper) code,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block code,
+.editor-styles-wrapper .wp-block code,
+.edit-post-visual-editor .editor-block-list__block code {
+  color: #141617;
+  color: var(--black);
+}
+:where(.editor-styles-wrapper) .wp-block-group.has-background,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-group.has-background,
+.editor-styles-wrapper .wp-block .wp-block-group.has-background,
+.edit-post-visual-editor .editor-block-list__block .wp-block-group.has-background {
+  color: #141617;
+  color: var(--black);
+}
+.lte-background-black :where(.editor-styles-wrapper) .blocks-gallery-caption,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .blocks-gallery-caption,
+.lte-background-black .editor-styles-wrapper .wp-block .blocks-gallery-caption,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block .blocks-gallery-caption,
+.lte-background-black :where(.editor-styles-wrapper) .wp-block-embed figcaption,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed figcaption,
+.lte-background-black .editor-styles-wrapper .wp-block .wp-block-embed figcaption,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block .wp-block-embed figcaption,
+.lte-background-black :where(.editor-styles-wrapper) .wp-block-image figcaption,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-image figcaption,
+.lte-background-black .editor-styles-wrapper .wp-block .wp-block-image figcaption,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block .wp-block-image figcaption {
+  color: rgba(255, 255, 255, 0.8);
+}
+:where(.editor-styles-wrapper) .wp-block-columns.alignfull,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-columns.alignfull,
+.editor-styles-wrapper .wp-block .wp-block-columns.alignfull,
+.edit-post-visual-editor .editor-block-list__block .wp-block-columns.alignfull,
+:where(.editor-styles-wrapper) .alignfull:not(.has-background) .wp-block-columns,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .alignfull:not(.has-background) .wp-block-columns,
+.editor-styles-wrapper .wp-block .alignfull:not(.has-background) .wp-block-columns,
+.edit-post-visual-editor .editor-block-list__block .alignfull:not(.has-background) .wp-block-columns {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+@media (min-width: 1200px) {
+  :where(.editor-styles-wrapper) .wp-block-columns.alignfull,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-columns.alignfull,
+  .editor-styles-wrapper .wp-block .wp-block-columns.alignfull,
+  .edit-post-visual-editor .editor-block-list__block .wp-block-columns.alignfull,
+  :where(.editor-styles-wrapper) .alignfull:not(.has-background) .wp-block-columns,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .alignfull:not(.has-background) .wp-block-columns,
+  .editor-styles-wrapper .wp-block .alignfull:not(.has-background) .wp-block-columns,
+  .edit-post-visual-editor .editor-block-list__block .alignfull:not(.has-background) .wp-block-columns {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+:where(.editor-styles-wrapper) .blocks-gallery-caption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .blocks-gallery-caption,
+.editor-styles-wrapper .wp-block .blocks-gallery-caption,
+.edit-post-visual-editor .editor-block-list__block .blocks-gallery-caption,
+:where(.editor-styles-wrapper) .wp-block-embed figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-embed figcaption,
+.editor-styles-wrapper .wp-block .wp-block-embed figcaption,
+.edit-post-visual-editor .editor-block-list__block .wp-block-embed figcaption,
+:where(.editor-styles-wrapper) .wp-block-image figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-image figcaption,
+.editor-styles-wrapper .wp-block .wp-block-image figcaption,
+.edit-post-visual-editor .editor-block-list__block .wp-block-image figcaption,
+:where(.editor-styles-wrapper) .blocks-gallery-grid .blocks-gallery-image figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .blocks-gallery-grid .blocks-gallery-image figcaption,
+.editor-styles-wrapper .wp-block .blocks-gallery-grid .blocks-gallery-image figcaption,
+.edit-post-visual-editor .editor-block-list__block .blocks-gallery-grid .blocks-gallery-image figcaption,
+:where(.editor-styles-wrapper) .blocks-gallery-grid .blocks-gallery-item figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .blocks-gallery-grid .blocks-gallery-item figcaption,
+.editor-styles-wrapper .wp-block .blocks-gallery-grid .blocks-gallery-item figcaption,
+.edit-post-visual-editor .editor-block-list__block .blocks-gallery-grid .blocks-gallery-item figcaption,
+:where(.editor-styles-wrapper) .wp-block-gallery .blocks-gallery-image figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-gallery .blocks-gallery-image figcaption,
+.editor-styles-wrapper .wp-block .wp-block-gallery .blocks-gallery-image figcaption,
+.edit-post-visual-editor .editor-block-list__block .wp-block-gallery .blocks-gallery-image figcaption,
+:where(.editor-styles-wrapper) .wp-block-gallery .blocks-gallery-item figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-gallery .blocks-gallery-item figcaption,
+.editor-styles-wrapper .wp-block .wp-block-gallery .blocks-gallery-item figcaption,
+.edit-post-visual-editor .editor-block-list__block .wp-block-gallery .blocks-gallery-item figcaption {
+  font-size: 14px;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+  padding-bottom: 20px !important;
+}
+:where(.editor-styles-wrapper) .wp-block-image figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-image figcaption,
+.editor-styles-wrapper .wp-block .wp-block-image figcaption,
+.edit-post-visual-editor .editor-block-list__block .wp-block-image figcaption {
+  font-size: 16px;
+}
+:where(.editor-styles-wrapper) .size-full.alignright,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .size-full.alignright,
+.editor-styles-wrapper .wp-block .size-full.alignright,
+.edit-post-visual-editor .editor-block-list__block .size-full.alignright {
+  margin-top: 20px;
+}
+:where(.editor-styles-wrapper) .color-dark-gray,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .color-dark-gray,
+.editor-styles-wrapper .wp-block .color-dark-gray,
+.edit-post-visual-editor .editor-block-list__block .color-dark-gray {
+  color: rgba(0, 0, 0, 0.25);
+  font-weight: 900 !important;
+}
+:where(.editor-styles-wrapper) table.shop_table thead th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th,
+.editor-styles-wrapper .wp-block table.shop_table thead th,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th {
+  background-color: #141617 !important;
+  background-color: var(--black) !important;
+}
+:where(.editor-styles-wrapper) table.wp-block-table,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table,
+.editor-styles-wrapper .wp-block table.wp-block-table,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table,
+:where(.editor-styles-wrapper) table.shop_table,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table,
+.editor-styles-wrapper .wp-block table.shop_table,
+.edit-post-visual-editor .editor-block-list__block table.shop_table,
+:where(.editor-styles-wrapper) table.lte-table,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table,
+.editor-styles-wrapper .wp-block table.lte-table,
+.edit-post-visual-editor .editor-block-list__block table.lte-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table th,
+.editor-styles-wrapper .wp-block table.wp-block-table th,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table th,
+:where(.editor-styles-wrapper) table.shop_table th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table th,
+.editor-styles-wrapper .wp-block table.shop_table th,
+.edit-post-visual-editor .editor-block-list__block table.shop_table th,
+:where(.editor-styles-wrapper) table.lte-table th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table th,
+.editor-styles-wrapper .wp-block table.lte-table th,
+.edit-post-visual-editor .editor-block-list__block table.lte-table th {
+  padding: 26px 24px 26px 78px;
+  font-size: 18px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table td,
+.editor-styles-wrapper .wp-block table.wp-block-table td,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table td,
+:where(.editor-styles-wrapper) table.shop_table td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table td,
+.editor-styles-wrapper .wp-block table.shop_table td,
+.edit-post-visual-editor .editor-block-list__block table.shop_table td,
+:where(.editor-styles-wrapper) table.lte-table td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table td,
+.editor-styles-wrapper .wp-block table.lte-table td,
+.edit-post-visual-editor .editor-block-list__block table.lte-table td {
+  padding: 16px 24px 16px 78px;
+  font-size: 16px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table thead tr:first-child th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead tr:first-child th:first-child,
+.editor-styles-wrapper .wp-block table.wp-block-table thead tr:first-child th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead tr:first-child th:first-child,
+:where(.editor-styles-wrapper) table.shop_table thead tr:first-child th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead tr:first-child th:first-child,
+.editor-styles-wrapper .wp-block table.shop_table thead tr:first-child th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead tr:first-child th:first-child,
+:where(.editor-styles-wrapper) table.lte-table thead tr:first-child th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead tr:first-child th:first-child,
+.editor-styles-wrapper .wp-block table.lte-table thead tr:first-child th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead tr:first-child th:first-child {
+  border-top-left-radius: 0px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table thead tr:first-child th:last-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead tr:first-child th:last-child,
+.editor-styles-wrapper .wp-block table.wp-block-table thead tr:first-child th:last-child,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead tr:first-child th:last-child,
+:where(.editor-styles-wrapper) table.shop_table thead tr:first-child th:last-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead tr:first-child th:last-child,
+.editor-styles-wrapper .wp-block table.shop_table thead tr:first-child th:last-child,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead tr:first-child th:last-child,
+:where(.editor-styles-wrapper) table.lte-table thead tr:first-child th:last-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead tr:first-child th:last-child,
+.editor-styles-wrapper .wp-block table.lte-table thead tr:first-child th:last-child,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead tr:first-child th:last-child {
+  border-top-right-radius: 0px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table thead th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th,
+.editor-styles-wrapper .wp-block table.wp-block-table thead th,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th,
+:where(.editor-styles-wrapper) table.shop_table thead th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th,
+.editor-styles-wrapper .wp-block table.shop_table thead th,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th,
+:where(.editor-styles-wrapper) table.lte-table thead th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th,
+.editor-styles-wrapper .wp-block table.lte-table thead th,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead th {
+  background-color: #ccc2a2;
+  background-color: var(--main);
+  color: #ffffff;
+  color: var(--white);
+  font-size: 24px;
+  font-family: 'Google Sans', serif;
+  font-weight: 500;
+  font-family: var(--font-headers), serif;
+  letter-spacing: 0;
+  font-weight: 600;
+  text-align: start;
+  border-color: rgba(0, 0, 0, 0.1);
+}
+:where(.editor-styles-wrapper) table.wp-block-table thead th h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th h1,
+.editor-styles-wrapper .wp-block table.wp-block-table thead th h1,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th h1,
+:where(.editor-styles-wrapper) table.shop_table thead th h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th h1,
+.editor-styles-wrapper .wp-block table.shop_table thead th h1,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th h1,
+:where(.editor-styles-wrapper) table.lte-table thead th h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th h1,
+.editor-styles-wrapper .wp-block table.lte-table thead th h1,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead th h1,
+:where(.editor-styles-wrapper) table.wp-block-table thead th h2,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th h2,
+.editor-styles-wrapper .wp-block table.wp-block-table thead th h2,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th h2,
+:where(.editor-styles-wrapper) table.shop_table thead th h2,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th h2,
+.editor-styles-wrapper .wp-block table.shop_table thead th h2,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th h2,
+:where(.editor-styles-wrapper) table.lte-table thead th h2,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th h2,
+.editor-styles-wrapper .wp-block table.lte-table thead th h2,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead th h2,
+:where(.editor-styles-wrapper) table.wp-block-table thead th h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th h3,
+.editor-styles-wrapper .wp-block table.wp-block-table thead th h3,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th h3,
+:where(.editor-styles-wrapper) table.shop_table thead th h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th h3,
+.editor-styles-wrapper .wp-block table.shop_table thead th h3,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th h3,
+:where(.editor-styles-wrapper) table.lte-table thead th h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th h3,
+.editor-styles-wrapper .wp-block table.lte-table thead th h3,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead th h3,
+:where(.editor-styles-wrapper) table.wp-block-table thead th h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th h4,
+.editor-styles-wrapper .wp-block table.wp-block-table thead th h4,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th h4,
+:where(.editor-styles-wrapper) table.shop_table thead th h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th h4,
+.editor-styles-wrapper .wp-block table.shop_table thead th h4,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th h4,
+:where(.editor-styles-wrapper) table.lte-table thead th h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th h4,
+.editor-styles-wrapper .wp-block table.lte-table thead th h4,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead th h4,
+:where(.editor-styles-wrapper) table.wp-block-table thead th h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th h5,
+.editor-styles-wrapper .wp-block table.wp-block-table thead th h5,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th h5,
+:where(.editor-styles-wrapper) table.shop_table thead th h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th h5,
+.editor-styles-wrapper .wp-block table.shop_table thead th h5,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th h5,
+:where(.editor-styles-wrapper) table.lte-table thead th h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th h5,
+.editor-styles-wrapper .wp-block table.lte-table thead th h5,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead th h5,
+:where(.editor-styles-wrapper) table.wp-block-table thead th h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th h6,
+.editor-styles-wrapper .wp-block table.wp-block-table thead th h6,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th h6,
+:where(.editor-styles-wrapper) table.shop_table thead th h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th h6,
+.editor-styles-wrapper .wp-block table.shop_table thead th h6,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th h6,
+:where(.editor-styles-wrapper) table.lte-table thead th h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th h6,
+.editor-styles-wrapper .wp-block table.lte-table thead th h6,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead th h6 {
+  text-transform: none;
+}
+:where(.editor-styles-wrapper) table.wp-block-table thead th a,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th a,
+.editor-styles-wrapper .wp-block table.wp-block-table thead th a,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th a,
+:where(.editor-styles-wrapper) table.shop_table thead th a,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th a,
+.editor-styles-wrapper .wp-block table.shop_table thead th a,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead th a,
+:where(.editor-styles-wrapper) table.lte-table thead th a,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th a,
+.editor-styles-wrapper .wp-block table.lte-table thead th a,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead th a {
+  color: #ffffff;
+  color: var(--white);
+}
+:where(.editor-styles-wrapper) table.wp-block-table thead + tbody:first-child tr:first-child td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead + tbody:first-child tr:first-child td,
+.editor-styles-wrapper .wp-block table.wp-block-table thead + tbody:first-child tr:first-child td,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead + tbody:first-child tr:first-child td,
+:where(.editor-styles-wrapper) table.shop_table thead + tbody:first-child tr:first-child td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead + tbody:first-child tr:first-child td,
+.editor-styles-wrapper .wp-block table.shop_table thead + tbody:first-child tr:first-child td,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead + tbody:first-child tr:first-child td,
+:where(.editor-styles-wrapper) table.lte-table thead + tbody:first-child tr:first-child td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead + tbody:first-child tr:first-child td,
+.editor-styles-wrapper .wp-block table.lte-table thead + tbody:first-child tr:first-child td,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead + tbody:first-child tr:first-child td,
+:where(.editor-styles-wrapper) table.wp-block-table thead + tbody:first-child tr:first-child th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead + tbody:first-child tr:first-child th,
+.editor-styles-wrapper .wp-block table.wp-block-table thead + tbody:first-child tr:first-child th,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table thead + tbody:first-child tr:first-child th,
+:where(.editor-styles-wrapper) table.shop_table thead + tbody:first-child tr:first-child th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead + tbody:first-child tr:first-child th,
+.editor-styles-wrapper .wp-block table.shop_table thead + tbody:first-child tr:first-child th,
+.edit-post-visual-editor .editor-block-list__block table.shop_table thead + tbody:first-child tr:first-child th,
+:where(.editor-styles-wrapper) table.lte-table thead + tbody:first-child tr:first-child th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead + tbody:first-child tr:first-child th,
+.editor-styles-wrapper .wp-block table.lte-table thead + tbody:first-child tr:first-child th,
+.edit-post-visual-editor .editor-block-list__block table.lte-table thead + tbody:first-child tr:first-child th {
+  border-top: 0;
+}
+:where(.editor-styles-wrapper) table.wp-block-table tbody,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody,
+:where(.editor-styles-wrapper) table.shop_table tbody,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody,
+.editor-styles-wrapper .wp-block table.shop_table tbody,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody,
+:where(.editor-styles-wrapper) table.lte-table tbody,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody,
+.editor-styles-wrapper .wp-block table.lte-table tbody,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody {
+  padding-top: 50px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table tbody th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody th,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody th,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody th,
+:where(.editor-styles-wrapper) table.shop_table tbody th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody th,
+.editor-styles-wrapper .wp-block table.shop_table tbody th,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody th,
+:where(.editor-styles-wrapper) table.lte-table tbody th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody th,
+.editor-styles-wrapper .wp-block table.lte-table tbody th,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody th,
+:where(.editor-styles-wrapper) table.wp-block-table tbody td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody td,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody td,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody td,
+:where(.editor-styles-wrapper) table.shop_table tbody td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody td,
+.editor-styles-wrapper .wp-block table.shop_table tbody td,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody td,
+:where(.editor-styles-wrapper) table.lte-table tbody td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody td,
+.editor-styles-wrapper .wp-block table.lte-table tbody td,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody td {
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  background-color: var(--white);
+  color: #141617;
+  color: var(--black);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+.lte-background-black :where(.editor-styles-wrapper) table.wp-block-table tbody th,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody th,
+.lte-background-black .editor-styles-wrapper .wp-block table.wp-block-table tbody th,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody th,
+.lte-background-black :where(.editor-styles-wrapper) table.shop_table tbody th,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody th,
+.lte-background-black .editor-styles-wrapper .wp-block table.shop_table tbody th,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block table.shop_table tbody th,
+.lte-background-black :where(.editor-styles-wrapper) table.lte-table tbody th,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody th,
+.lte-background-black .editor-styles-wrapper .wp-block table.lte-table tbody th,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block table.lte-table tbody th,
+.lte-background-black :where(.editor-styles-wrapper) table.wp-block-table tbody td,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody td,
+.lte-background-black .editor-styles-wrapper .wp-block table.wp-block-table tbody td,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody td,
+.lte-background-black :where(.editor-styles-wrapper) table.shop_table tbody td,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody td,
+.lte-background-black .editor-styles-wrapper .wp-block table.shop_table tbody td,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block table.shop_table tbody td,
+.lte-background-black :where(.editor-styles-wrapper) table.lte-table tbody td,
+.lte-background-black .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody td,
+.lte-background-black .editor-styles-wrapper .wp-block table.lte-table tbody td,
+.lte-background-black .edit-post-visual-editor .editor-block-list__block table.lte-table tbody td {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+:where(.editor-styles-wrapper) table.wp-block-table tbody th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody th:first-child,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody th:first-child,
+:where(.editor-styles-wrapper) table.shop_table tbody th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody th:first-child,
+.editor-styles-wrapper .wp-block table.shop_table tbody th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody th:first-child,
+:where(.editor-styles-wrapper) table.lte-table tbody th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody th:first-child,
+.editor-styles-wrapper .wp-block table.lte-table tbody th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody th:first-child,
+:where(.editor-styles-wrapper) table.wp-block-table tbody td:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody td:first-child,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody td:first-child,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody td:first-child,
+:where(.editor-styles-wrapper) table.shop_table tbody td:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody td:first-child,
+.editor-styles-wrapper .wp-block table.shop_table tbody td:first-child,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody td:first-child,
+:where(.editor-styles-wrapper) table.lte-table tbody td:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody td:first-child,
+.editor-styles-wrapper .wp-block table.lte-table tbody td:first-child,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody td:first-child {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+:where(.editor-styles-wrapper) table.wp-block-table tbody th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody th,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody th,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody th,
+:where(.editor-styles-wrapper) table.shop_table tbody th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody th,
+.editor-styles-wrapper .wp-block table.shop_table tbody th,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody th,
+:where(.editor-styles-wrapper) table.lte-table tbody th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody th,
+.editor-styles-wrapper .wp-block table.lte-table tbody th,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody th {
+  background-color: #f3f3ee;
+  background-color: var(--gray);
+}
+:where(.editor-styles-wrapper) table.wp-block-table tbody tr:first-child td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody tr:first-child td,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody tr:first-child td,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody tr:first-child td,
+:where(.editor-styles-wrapper) table.shop_table tbody tr:first-child td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody tr:first-child td,
+.editor-styles-wrapper .wp-block table.shop_table tbody tr:first-child td,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody tr:first-child td,
+:where(.editor-styles-wrapper) table.lte-table tbody tr:first-child td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody tr:first-child td,
+.editor-styles-wrapper .wp-block table.lte-table tbody tr:first-child td,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody tr:first-child td,
+:where(.editor-styles-wrapper) table.wp-block-table tbody tr:first-child th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody tr:first-child th,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody tr:first-child th,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody tr:first-child th,
+:where(.editor-styles-wrapper) table.shop_table tbody tr:first-child th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody tr:first-child th,
+.editor-styles-wrapper .wp-block table.shop_table tbody tr:first-child th,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody tr:first-child th,
+:where(.editor-styles-wrapper) table.lte-table tbody tr:first-child th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody tr:first-child th,
+.editor-styles-wrapper .wp-block table.lte-table tbody tr:first-child th,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody tr:first-child th {
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  border-color: var(--main);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+:where(.editor-styles-wrapper) table.wp-block-table tbody tr:first-child > th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody tr:first-child > th,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody tr:first-child > th,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody tr:first-child > th,
+:where(.editor-styles-wrapper) table.shop_table tbody tr:first-child > th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody tr:first-child > th,
+.editor-styles-wrapper .wp-block table.shop_table tbody tr:first-child > th,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody tr:first-child > th,
+:where(.editor-styles-wrapper) table.lte-table tbody tr:first-child > th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody tr:first-child > th,
+.editor-styles-wrapper .wp-block table.lte-table tbody tr:first-child > th,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody tr:first-child > th {
+  background-color: #141617;
+  background-color: var(--black);
+  color: #ffffff;
+  color: var(--white);
+  border-right: none;
+  border-top: none;
+  border-bottom: none;
+  font-size: 18px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table tbody tr:first-child th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody tr:first-child th:first-child,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody tr:first-child th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody tr:first-child th:first-child,
+:where(.editor-styles-wrapper) table.shop_table tbody tr:first-child th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody tr:first-child th:first-child,
+.editor-styles-wrapper .wp-block table.shop_table tbody tr:first-child th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody tr:first-child th:first-child,
+:where(.editor-styles-wrapper) table.lte-table tbody tr:first-child th:first-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody tr:first-child th:first-child,
+.editor-styles-wrapper .wp-block table.lte-table tbody tr:first-child th:first-child,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody tr:first-child th:first-child {
+  border-top-left-radius: 0px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table tbody tr:first-child th:last-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table tbody tr:first-child th:last-child,
+.editor-styles-wrapper .wp-block table.wp-block-table tbody tr:first-child th:last-child,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table tbody tr:first-child th:last-child,
+:where(.editor-styles-wrapper) table.shop_table tbody tr:first-child th:last-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table tbody tr:first-child th:last-child,
+.editor-styles-wrapper .wp-block table.shop_table tbody tr:first-child th:last-child,
+.edit-post-visual-editor .editor-block-list__block table.shop_table tbody tr:first-child th:last-child,
+:where(.editor-styles-wrapper) table.lte-table tbody tr:first-child th:last-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table tbody tr:first-child th:last-child,
+.editor-styles-wrapper .wp-block table.lte-table tbody tr:first-child th:last-child,
+.edit-post-visual-editor .editor-block-list__block table.lte-table tbody tr:first-child th:last-child {
+  border-top-right-radius: 0px;
+}
+:where(.editor-styles-wrapper) table.wp-block-table td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table td,
+.editor-styles-wrapper .wp-block table.wp-block-table td,
+.edit-post-visual-editor .editor-block-list__block table.wp-block-table td,
+:where(.editor-styles-wrapper) table.shop_table td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table td,
+.editor-styles-wrapper .wp-block table.shop_table td,
+.edit-post-visual-editor .editor-block-list__block table.shop_table td,
+:where(.editor-styles-wrapper) table.lte-table td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table td,
+.editor-styles-wrapper .wp-block table.lte-table td,
+.edit-post-visual-editor .editor-block-list__block table.lte-table td {
+  border: 1px solid var(--white);
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) table.wp-block-table thead th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table thead th,
+  .editor-styles-wrapper .wp-block table.wp-block-table thead th,
+  .edit-post-visual-editor .editor-block-list__block table.wp-block-table thead th,
+  :where(.editor-styles-wrapper) table.shop_table thead th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table thead th,
+  .editor-styles-wrapper .wp-block table.shop_table thead th,
+  .edit-post-visual-editor .editor-block-list__block table.shop_table thead th,
+  :where(.editor-styles-wrapper) table.lte-table thead th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table thead th,
+  .editor-styles-wrapper .wp-block table.lte-table thead th,
+  .edit-post-visual-editor .editor-block-list__block table.lte-table thead th {
+    font-size: 14px;
+  }
+  :where(.editor-styles-wrapper) table.wp-block-table th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table th,
+  .editor-styles-wrapper .wp-block table.wp-block-table th,
+  .edit-post-visual-editor .editor-block-list__block table.wp-block-table th,
+  :where(.editor-styles-wrapper) table.shop_table th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table th,
+  .editor-styles-wrapper .wp-block table.shop_table th,
+  .edit-post-visual-editor .editor-block-list__block table.shop_table th,
+  :where(.editor-styles-wrapper) table.lte-table th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table th,
+  .editor-styles-wrapper .wp-block table.lte-table th,
+  .edit-post-visual-editor .editor-block-list__block table.lte-table th,
+  :where(.editor-styles-wrapper) table.wp-block-table td,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table td,
+  .editor-styles-wrapper .wp-block table.wp-block-table td,
+  .edit-post-visual-editor .editor-block-list__block table.wp-block-table td,
+  :where(.editor-styles-wrapper) table.shop_table td,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table td,
+  .editor-styles-wrapper .wp-block table.shop_table td,
+  .edit-post-visual-editor .editor-block-list__block table.shop_table td,
+  :where(.editor-styles-wrapper) table.lte-table td,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table td,
+  .editor-styles-wrapper .wp-block table.lte-table td,
+  .edit-post-visual-editor .editor-block-list__block table.lte-table td {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+}
+@media (max-width: 479px) {
+  :where(.editor-styles-wrapper) table.wp-block-table th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table th,
+  .editor-styles-wrapper .wp-block table.wp-block-table th,
+  .edit-post-visual-editor .editor-block-list__block table.wp-block-table th,
+  :where(.editor-styles-wrapper) table.shop_table th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table th,
+  .editor-styles-wrapper .wp-block table.shop_table th,
+  .edit-post-visual-editor .editor-block-list__block table.shop_table th,
+  :where(.editor-styles-wrapper) table.lte-table th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table th,
+  .editor-styles-wrapper .wp-block table.lte-table th,
+  .edit-post-visual-editor .editor-block-list__block table.lte-table th,
+  :where(.editor-styles-wrapper) table.wp-block-table td,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.wp-block-table td,
+  .editor-styles-wrapper .wp-block table.wp-block-table td,
+  .edit-post-visual-editor .editor-block-list__block table.wp-block-table td,
+  :where(.editor-styles-wrapper) table.shop_table td,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.shop_table td,
+  .editor-styles-wrapper .wp-block table.shop_table td,
+  .edit-post-visual-editor .editor-block-list__block table.shop_table td,
+  :where(.editor-styles-wrapper) table.lte-table td,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block table.lte-table td,
+  .editor-styles-wrapper .wp-block table.lte-table td,
+  .edit-post-visual-editor .editor-block-list__block table.lte-table td {
+    font-size: 12px;
+    padding: 5px 7px;
+  }
+}
+:where(.editor-styles-wrapper) .lte-shadow-table,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table,
+.editor-styles-wrapper .wp-block .lte-shadow-table,
+.edit-post-visual-editor .editor-block-list__block .lte-shadow-table {
+  position: relative;
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) .lte-shadow-table,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table,
+  .editor-styles-wrapper .wp-block .lte-shadow-table,
+  .edit-post-visual-editor .editor-block-list__block .lte-shadow-table {
+    overflow-x: auto !important;
+  }
+  :where(.editor-styles-wrapper) .lte-shadow-table table,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table table,
+  .editor-styles-wrapper .wp-block .lte-shadow-table table,
+  .edit-post-visual-editor .editor-block-list__block .lte-shadow-table table {
+    display: table;
+    width: 100%;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    min-width: 500px;
+  }
+}
+:where(.editor-styles-wrapper) .lte-shadow-table:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table:before,
+.editor-styles-wrapper .wp-block .lte-shadow-table:before,
+.edit-post-visual-editor .editor-block-list__block .lte-shadow-table:before,
+:where(.editor-styles-wrapper) .lte-shadow-table:after,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table:after,
+.editor-styles-wrapper .wp-block .lte-shadow-table:after,
+.edit-post-visual-editor .editor-block-list__block .lte-shadow-table:after {
+  display: block;
+  content: "";
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  bottom: -12px;
+  background-color: #ffffff;
+  background-color: var(--white);
+  height: 12px;
+  opacity: .2;
+}
+:where(.editor-styles-wrapper) .lte-shadow-table:before,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table:before,
+.editor-styles-wrapper .wp-block .lte-shadow-table:before,
+.edit-post-visual-editor .editor-block-list__block .lte-shadow-table:before {
+  left: 5px;
+  right: 5px;
+  bottom: -6px;
+}
+:where(.editor-styles-wrapper) .lte-shadow-table tbody tr:first-child td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table tbody tr:first-child td,
+.editor-styles-wrapper .wp-block .lte-shadow-table tbody tr:first-child td,
+.edit-post-visual-editor .editor-block-list__block .lte-shadow-table tbody tr:first-child td,
+:where(.editor-styles-wrapper) .lte-shadow-table tbody tr:first-child th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table tbody tr:first-child th,
+.editor-styles-wrapper .wp-block .lte-shadow-table tbody tr:first-child th,
+.edit-post-visual-editor .editor-block-list__block .lte-shadow-table tbody tr:first-child th {
+  padding-top: 50px;
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) .lte-shadow-table tbody tr:first-child td,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table tbody tr:first-child td,
+  .editor-styles-wrapper .wp-block .lte-shadow-table tbody tr:first-child td,
+  .edit-post-visual-editor .editor-block-list__block .lte-shadow-table tbody tr:first-child td,
+  :where(.editor-styles-wrapper) .lte-shadow-table tbody tr:first-child th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table tbody tr:first-child th,
+  .editor-styles-wrapper .wp-block .lte-shadow-table tbody tr:first-child th,
+  .edit-post-visual-editor .editor-block-list__block .lte-shadow-table tbody tr:first-child th {
+    padding-top: 20px;
+  }
+}
+:where(.editor-styles-wrapper) .lte-shadow-table tbody tr:last-child td,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table tbody tr:last-child td,
+.editor-styles-wrapper .wp-block .lte-shadow-table tbody tr:last-child td,
+.edit-post-visual-editor .editor-block-list__block .lte-shadow-table tbody tr:last-child td,
+:where(.editor-styles-wrapper) .lte-shadow-table tbody tr:last-child th,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table tbody tr:last-child th,
+.editor-styles-wrapper .wp-block .lte-shadow-table tbody tr:last-child th,
+.edit-post-visual-editor .editor-block-list__block .lte-shadow-table tbody tr:last-child th {
+  padding-bottom: 50px;
+}
+@media (max-width: 767px) {
+  :where(.editor-styles-wrapper) .lte-shadow-table tbody tr:last-child td,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table tbody tr:last-child td,
+  .editor-styles-wrapper .wp-block .lte-shadow-table tbody tr:last-child td,
+  .edit-post-visual-editor .editor-block-list__block .lte-shadow-table tbody tr:last-child td,
+  :where(.editor-styles-wrapper) .lte-shadow-table tbody tr:last-child th,
+  .editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .lte-shadow-table tbody tr:last-child th,
+  .editor-styles-wrapper .wp-block .lte-shadow-table tbody tr:last-child th,
+  .edit-post-visual-editor .editor-block-list__block .lte-shadow-table tbody tr:last-child th {
+    padding-bottom: 20px;
+  }
+}
+:where(.editor-styles-wrapper) h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+.editor-styles-wrapper .wp-block h1,
+.edit-post-visual-editor .editor-block-list__block h1 {
+  margin-bottom: 16px;
+}
+:where(.editor-styles-wrapper) h1 + h2,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1 + h2,
+.editor-styles-wrapper .wp-block h1 + h2,
+.edit-post-visual-editor .editor-block-list__block h1 + h2,
+:where(.editor-styles-wrapper) h1 + h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1 + h3,
+.editor-styles-wrapper .wp-block h1 + h3,
+.edit-post-visual-editor .editor-block-list__block h1 + h3,
+:where(.editor-styles-wrapper) h1 + h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1 + h4,
+.editor-styles-wrapper .wp-block h1 + h4,
+.edit-post-visual-editor .editor-block-list__block h1 + h4,
+:where(.editor-styles-wrapper) h1 + h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1 + h5,
+.editor-styles-wrapper .wp-block h1 + h5,
+.edit-post-visual-editor .editor-block-list__block h1 + h5,
+:where(.editor-styles-wrapper) h1 + h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1 + h6,
+.editor-styles-wrapper .wp-block h1 + h6,
+.edit-post-visual-editor .editor-block-list__block h1 + h6,
+:where(.editor-styles-wrapper) h2 + h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2 + h3,
+.editor-styles-wrapper .wp-block h2 + h3,
+.edit-post-visual-editor .editor-block-list__block h2 + h3,
+:where(.editor-styles-wrapper) h2 + h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2 + h4,
+.editor-styles-wrapper .wp-block h2 + h4,
+.edit-post-visual-editor .editor-block-list__block h2 + h4,
+:where(.editor-styles-wrapper) h2 + h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2 + h5,
+.editor-styles-wrapper .wp-block h2 + h5,
+.edit-post-visual-editor .editor-block-list__block h2 + h5,
+:where(.editor-styles-wrapper) h2 + h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h2 + h6,
+.editor-styles-wrapper .wp-block h2 + h6,
+.edit-post-visual-editor .editor-block-list__block h2 + h6,
+:where(.editor-styles-wrapper) h3 + h4,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3 + h4,
+.editor-styles-wrapper .wp-block h3 + h4,
+.edit-post-visual-editor .editor-block-list__block h3 + h4,
+:where(.editor-styles-wrapper) h3 + h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3 + h5,
+.editor-styles-wrapper .wp-block h3 + h5,
+.edit-post-visual-editor .editor-block-list__block h3 + h5,
+:where(.editor-styles-wrapper) h3 + h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h3 + h6,
+.editor-styles-wrapper .wp-block h3 + h6,
+.edit-post-visual-editor .editor-block-list__block h3 + h6,
+:where(.editor-styles-wrapper) h4 + h5,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4 + h5,
+.editor-styles-wrapper .wp-block h4 + h5,
+.edit-post-visual-editor .editor-block-list__block h4 + h5,
+:where(.editor-styles-wrapper) h4 + h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h4 + h6,
+.editor-styles-wrapper .wp-block h4 + h6,
+.edit-post-visual-editor .editor-block-list__block h4 + h6,
+:where(.editor-styles-wrapper) h5 + h6,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h5 + h6,
+.editor-styles-wrapper .wp-block h5 + h6,
+.edit-post-visual-editor .editor-block-list__block h5 + h6 {
+  margin-top: 0;
+}
+:where(.editor-styles-wrapper) hr,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr,
+.editor-styles-wrapper .wp-block hr,
+.edit-post-visual-editor .editor-block-list__block hr {
+  margin: 30px 0 26px 0;
+}
+:where(.editor-styles-wrapper) hr + h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr + h1,
+.editor-styles-wrapper .wp-block hr + h1,
+.edit-post-visual-editor .editor-block-list__block hr + h1,
+:where(.editor-styles-wrapper) hr + h2,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr + h2,
+.editor-styles-wrapper .wp-block hr + h2,
+.edit-post-visual-editor .editor-block-list__block hr + h2,
+:where(.editor-styles-wrapper) hr + h3,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr + h3,
+.editor-styles-wrapper .wp-block hr + h3,
+.edit-post-visual-editor .editor-block-list__block hr + h3 {
+  margin-top: 30px;
+}
+:where(.editor-styles-wrapper) dl dd,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block dl dd,
+.editor-styles-wrapper .wp-block dl dd,
+.edit-post-visual-editor .editor-block-list__block dl dd {
+  margin: 0 0 10px 20px;
+}
+:where(.editor-styles-wrapper) ol ul,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ol ul,
+.editor-styles-wrapper .wp-block ol ul,
+.edit-post-visual-editor .editor-block-list__block ol ul,
+:where(.editor-styles-wrapper) ul ul,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ul ul,
+.editor-styles-wrapper .wp-block ul ul,
+.edit-post-visual-editor .editor-block-list__block ul ul,
+:where(.editor-styles-wrapper) ol ol,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ol ol,
+.editor-styles-wrapper .wp-block ol ol,
+.edit-post-visual-editor .editor-block-list__block ol ol,
+:where(.editor-styles-wrapper) ul ol,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ul ol,
+.editor-styles-wrapper .wp-block ul ol,
+.edit-post-visual-editor .editor-block-list__block ul ol {
+  margin-top: 6px;
+}
+:where(.editor-styles-wrapper) dt,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block dt,
+.editor-styles-wrapper .wp-block dt,
+.edit-post-visual-editor .editor-block-list__block dt {
+  font-weight: bold;
+}
+:where(.editor-styles-wrapper) p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block p,
+.editor-styles-wrapper .wp-block p,
+.edit-post-visual-editor .editor-block-list__block p {
+  margin-bottom: 30px;
+}
+:where(.editor-styles-wrapper) p:last-child,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block p:last-child,
+.editor-styles-wrapper .wp-block p:last-child,
+.edit-post-visual-editor .editor-block-list__block p:last-child {
+  margin-bottom: 0;
+}
+:where(.editor-styles-wrapper) kbd,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block kbd,
+.editor-styles-wrapper .wp-block kbd,
+.edit-post-visual-editor .editor-block-list__block kbd {
+  padding: 2px 4px;
+  font-size: 90%;
+  color: #fff;
+  background-color: #333;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.25);
+}
+:where(.editor-styles-wrapper) code,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block code,
+.editor-styles-wrapper .wp-block code,
+.edit-post-visual-editor .editor-block-list__block code,
+:where(.editor-styles-wrapper) kbd,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block kbd,
+.editor-styles-wrapper .wp-block kbd,
+.edit-post-visual-editor .editor-block-list__block kbd,
+:where(.editor-styles-wrapper) pre,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block pre,
+.editor-styles-wrapper .wp-block pre,
+.edit-post-visual-editor .editor-block-list__block pre,
+:where(.editor-styles-wrapper) samp,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block samp,
+.editor-styles-wrapper .wp-block samp,
+.edit-post-visual-editor .editor-block-list__block samp {
+  font-family: monospace, monospace;
+  font-size: 1em;
+}
+:where(.editor-styles-wrapper) abbr[title],
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block abbr[title],
+.editor-styles-wrapper .wp-block abbr[title],
+.edit-post-visual-editor .editor-block-list__block abbr[title] {
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration: underline dotted;
+}
+:where(.editor-styles-wrapper) h1,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block h1,
+.editor-styles-wrapper .wp-block h1,
+.edit-post-visual-editor .editor-block-list__block h1 {
+  font-size: 64px;
+}
+:where(.editor-styles-wrapper) p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block p,
+.editor-styles-wrapper .wp-block p,
+.edit-post-visual-editor .editor-block-list__block p {
+  font-size: 18px;
+}
+:where(.editor-styles-wrapper) hr,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block hr,
+.editor-styles-wrapper .wp-block hr,
+.edit-post-visual-editor .editor-block-list__block hr {
+  border-top: 1px solid #141617;
+  border-bottom: 0 !important;
+}
+:where(.editor-styles-wrapper)[data-align="center"] ul,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block[data-align="center"] ul,
+.editor-styles-wrapper .wp-block[data-align="center"] ul,
+.edit-post-visual-editor .editor-block-list__block[data-align="center"] ul {
+  list-style-type: none !important;
+}
+:where(.editor-styles-wrapper) .wp-block-quote__citation,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-quote__citation,
+.editor-styles-wrapper .wp-block .wp-block-quote__citation,
+.edit-post-visual-editor .editor-block-list__block .wp-block-quote__citation,
+:where(.editor-styles-wrapper) .wp-block-pullquote__citation,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-pullquote__citation,
+.editor-styles-wrapper .wp-block .wp-block-pullquote__citation,
+.edit-post-visual-editor .editor-block-list__block .wp-block-pullquote__citation {
+  text-transform: none;
+  font-family: 'Google Sans', sans-serif;
+  font-family: var(--font-main), sans-serif;
+  letter-spacing: var(--font-main-letterspacing);
+  font-weight: 400;
+  font-weight: normal;
+}
+:where(.editor-styles-wrapper) .wp-block-table__cell-content,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-table__cell-content,
+.editor-styles-wrapper .wp-block .wp-block-table__cell-content,
+.edit-post-visual-editor .editor-block-list__block .wp-block-table__cell-content {
+  padding: 0;
+}
+:where(.editor-styles-wrapper)[data-type="core/heading"] + div[data-type="core/heading"] .editor-rich-text__tinymce,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block[data-type="core/heading"] + div[data-type="core/heading"] .editor-rich-text__tinymce,
+.editor-styles-wrapper .wp-block[data-type="core/heading"] + div[data-type="core/heading"] .editor-rich-text__tinymce,
+.edit-post-visual-editor .editor-block-list__block[data-type="core/heading"] + div[data-type="core/heading"] .editor-rich-text__tinymce {
+  margin-top: 0 !important;
+}
+:where(.editor-styles-wrapper) ul li,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ul li,
+.editor-styles-wrapper .wp-block ul li,
+.edit-post-visual-editor .editor-block-list__block ul li {
+  margin-bottom: 6px;
+}
+:where(.editor-styles-wrapper) ul.blocks-gallery-grid li,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block ul.blocks-gallery-grid li,
+.editor-styles-wrapper .wp-block ul.blocks-gallery-grid li,
+.edit-post-visual-editor .editor-block-list__block ul.blocks-gallery-grid li {
+  margin-bottom: 16px;
+}
+:where(.editor-styles-wrapper) .wp-block-image,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-image,
+.editor-styles-wrapper .wp-block .wp-block-image,
+.edit-post-visual-editor .editor-block-list__block .wp-block-image {
+  margin-bottom: 1em !important;
+}
+:where(.editor-styles-wrapper) .wp-block-image figcaption,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-image figcaption,
+.editor-styles-wrapper .wp-block .wp-block-image figcaption,
+.edit-post-visual-editor .editor-block-list__block .wp-block-image figcaption {
+  margin-top: -10px;
+}
+:where(.editor-styles-wrapper) .wp-block-cover,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover,
+.editor-styles-wrapper .wp-block .wp-block-cover,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover {
+  border-radius: 0px;
+}
+:where(.editor-styles-wrapper) .wp-block-cover .has-text-align-left,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover .has-text-align-left,
+.editor-styles-wrapper .wp-block .wp-block-cover .has-text-align-left,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover .has-text-align-left {
+  padding-left: 35px !important;
+  padding-right: 35px !important;
+}
+:where(.editor-styles-wrapper) .wp-block-cover.is-dark-theme,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover.is-dark-theme,
+.editor-styles-wrapper .wp-block .wp-block-cover.is-dark-theme,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover.is-dark-theme {
+  padding-left: 15px !important;
+  padding-right: 15px !important;
+}
+:where(.editor-styles-wrapper) .wp-block-cover a,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover a,
+.editor-styles-wrapper .wp-block .wp-block-cover a,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover a {
+  color: #fff;
+}
+:where(.editor-styles-wrapper) .wp-block-cover__inner-container .wp-block p,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover__inner-container .wp-block p,
+.editor-styles-wrapper .wp-block .wp-block-cover__inner-container .wp-block p,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover__inner-container .wp-block p,
+:where(.editor-styles-wrapper) .wp-block-cover .wp-block-cover-text,
+.editor-styles-wrapper :where(:not(.is-layout-flex, .is-layout-grid)) > .wp-block .wp-block-cover .wp-block-cover-text,
+.editor-styles-wrapper .wp-block .wp-block-cover .wp-block-cover-text,
+.edit-post-visual-editor .editor-block-list__block .wp-block-cover .wp-block-cover-text {
+  color: #ffffff;
+  color: var(--white);
+}
+.wp-block-cover-image .wp-block-cover__inner-container,
+.wp-block-cover .wp-block-cover__inner-container {
+  width: 100% !important;
+}
+.editor-styles-wrapper .wp-block .wp-block-button,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-button {
+  margin-bottom: 1.5em;
+}
+.editor-styles-wrapper .wp-block .wp-block-image img,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-image img {
+  border-radius: 0px;
+}
+.editor-styles-wrapper .wp-block .wp-block-gallery,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-gallery {
+  margin-bottom: 20px;
+}
+.editor-styles-wrapper .wp-block .wp-block-gallery img,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-gallery img {
+  border-radius: 0px;
+}
+.editor-styles-wrapper .wp-block .wp-block-gallery figure,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-gallery figure {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.editor-styles-wrapper .wp-block .wp-block-pullquote.alignleft,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-pullquote.alignleft {
+  margin-right: 30px;
+}
+.editor-styles-wrapper .wp-block .wp-block-pullquote.alignright,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-pullquote.alignright {
+  margin-left: 30px;
+}
+.editor-styles-wrapper .wp-block .wp-block-pullquote__citation,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-pullquote__citation,
+.editor-styles-wrapper .wp-block .wp-block-quote__citation,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-quote__citation {
+  font-weight: bold;
+  font-style: normal;
+  margin-top: 30px;
+  margin-bottom: 0px;
+  text-align: center;
+  padding-top: 25px;
+  color: #ccc2a2;
+  color: var(--main);
+  display: block;
+  font-size: 16px;
+  position: relative;
+}
+.editor-styles-wrapper .wp-block .wp-block-pullquote__citation:before,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-pullquote__citation:before,
+.editor-styles-wrapper .wp-block .wp-block-quote__citation:before,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit .wp-block-quote__citation:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  display: none;
+}
+.editor-styles-wrapper .wp-block blockquote,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit blockquote {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.editor-styles-wrapper .wp-block blockquote p,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit blockquote p {
+  font-size: 18px;
+}
+.editor-styles-wrapper .wp-block blockquote div,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit blockquote div {
+  text-align: center;
+}
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-large p,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit blockquote.wp-block-quote.is-large p,
+.editor-styles-wrapper .wp-block blockquote.wp-block-quote.is-style-large p,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit blockquote.wp-block-quote.is-style-large p {
+  font-size: 20px;
+}
+.editor-styles-wrapper .wp-block h1,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit h1,
+.editor-styles-wrapper .wp-block h2,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit h2,
+.editor-styles-wrapper .wp-block h3,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit h3,
+.editor-styles-wrapper .wp-block h4,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit h4,
+.editor-styles-wrapper .wp-block h5,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit h5,
+.editor-styles-wrapper .wp-block h6,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit h6 {
+  font-family: 'Google Sans', serif;
+  font-weight: 500;
+  font-family: var(--font-headers), serif;
+  letter-spacing: 0;
+  font-weight: 600;
+  color: #141617;
+  color: var(--black);
+}
+.editor-styles-wrapper .wp-block ul,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit ul,
+.editor-styles-wrapper .wp-block li,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit li,
+.editor-styles-wrapper .wp-block pre,
+.edit-post-visual-editor .editor-block-list__block .editor-block-list__block-edit pre {
+  font-size: 16px;
+  line-height: 1.7em;
+  font-family: 'Google Sans', sans-serif;
+  font-family: var(--font-main), sans-serif;
+  letter-spacing: var(--font-main-letterspacing);
+  font-weight: 400;
+}
+.wp-block-pullquote.is-style-solid-color blockquote {
+  max-width: initial !important;
+}
+.mpp-profile-gutenberg-wrap {
+  background-color: #f3f3ee;
+  background-color: var(--gray);
+  color: #141617;
+  color: var(--black);
+}
+@font-face {
+  font-family: 'lte-font';
+  src: url('../fonts/lte-font.eot?67100412');
+  src: url('../fonts/lte-font.eot?67100412#iefix') format('embedded-opentype'), url('../fonts/lte-font.woff2?67100412') format('woff2'), url('../fonts/lte-font.woff?67100412') format('woff'), url('../fonts/lte-font.ttf?67100412') format('truetype'), url('../fonts/lte-font.svg?67100412#jtx-font') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+:root {
+  --font-main: 'Google Sans';
+  --font-headers: 'Google Sans';
+  --font-subheaders: 'Newsreader';
+  --font-main-letterspacing: 0;
+  --font-headers-letterspacing: 0;
+  --font-subheaders-letterspacing: 0;
+  --main: #ccc2a2;
+  --second: #ccc2a2;
+  --gray: #f3f3ee;
+  --gray-light: #eeeee5;
+  --black: #141617;
+  --white: #ffffff;
+  --red: #b34325;
+  --green: #2a3f33;
+  --yellow: #e8bf69;
+  --gray-border: #E9E9E9;
+  --black-dark: #152527;
+}
